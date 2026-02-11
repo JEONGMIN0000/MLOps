@@ -1,0 +1,6950 @@
+[
+  {
+    "bbsnnm": "한강",
+    "obscd": "10011100",
+    "obsnm": "대관령",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "100105",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10011217",
+    "obsnm": "정선군",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "100112",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014010",
+    "obsnm": "평창군(월정분교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100108",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014020",
+    "obsnm": "정선군(정선군2청사)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100112",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014080",
+    "obsnm": "강릉시(대기리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100106",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014090",
+    "obsnm": "정선군(고한읍사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100113",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014100",
+    "obsnm": "삼척시(번천리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100101",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014110",
+    "obsnm": "평창군(상진부리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100108",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014120",
+    "obsnm": "평창군(수하리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100105",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014130",
+    "obsnm": "정선군(애산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100112",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014140",
+    "obsnm": "정선군(송계리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100104",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014150",
+    "obsnm": "정선군(직전리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100113",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014160",
+    "obsnm": "평창군(율치리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100115",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014170",
+    "obsnm": "강릉시(대기리2)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100106",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014180",
+    "obsnm": "삼척시(광동리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100102",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014190",
+    "obsnm": "삼척시(광동댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100101",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014197",
+    "obsnm": "태백시(상사미동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100101",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014200",
+    "obsnm": "평창군(회동리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100115",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014210",
+    "obsnm": "평창군(수항리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100109",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014220",
+    "obsnm": "정선군(문곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100114",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014230",
+    "obsnm": "정선군(유천리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100106",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014240",
+    "obsnm": "정선군(덕암리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100102",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10014260",
+    "obsnm": "송천1교",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100105",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10021121",
+    "obsnm": "영월",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "100213",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024010",
+    "obsnm": "평창군(가평초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100203",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024060",
+    "obsnm": "평창군(방림면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100205",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024090",
+    "obsnm": "평창군(흥정리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100201",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024100",
+    "obsnm": "평창군(계촌리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100204",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024110",
+    "obsnm": "평창군(유포리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100202",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024120",
+    "obsnm": "평창군(유포리2)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100202",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024130",
+    "obsnm": "평창군(도사리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100201",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024140",
+    "obsnm": "평창군(고길리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100206",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024150",
+    "obsnm": "평창군(신리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100203",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024160",
+    "obsnm": "평창군(이승복기념관)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100201",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024170",
+    "obsnm": "영월군(무릉리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100210",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024180",
+    "obsnm": "평창군(계촌리2)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100204",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024190",
+    "obsnm": "평창군(원길리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100201",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024200",
+    "obsnm": "평창군(후평리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100205",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024210",
+    "obsnm": "평창군(대화리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100203",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024220",
+    "obsnm": "영월군(북쌍리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100213",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024230",
+    "obsnm": "횡성군(부곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100208",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024240",
+    "obsnm": "원주시(황둔리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100209",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024250",
+    "obsnm": "횡성군(상안리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100208",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10024260",
+    "obsnm": "영월군(연덕리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100212",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10031221",
+    "obsnm": "제천",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "100314",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034050",
+    "obsnm": "단양군(영춘중교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100306",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034060",
+    "obsnm": "제천시(덕주휴게소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100318",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034070",
+    "obsnm": "단양군(올산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100309",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034080",
+    "obsnm": "제천시(평동리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100316",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034090",
+    "obsnm": "제천시(물태리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100319",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034100",
+    "obsnm": "단양군(하방리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100309",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034110",
+    "obsnm": "단양군(오사리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100306",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034120",
+    "obsnm": "영월군(주문리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100305",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034130",
+    "obsnm": "충주시(충주댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100319",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034140",
+    "obsnm": "단양군(가평리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100101",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034150",
+    "obsnm": "제천시(삼거리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100315",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034160",
+    "obsnm": "제천시(도전리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100317",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034170",
+    "obsnm": "단양군(율곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100307",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10034180",
+    "obsnm": "영월군(내리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100304",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10041127",
+    "obsnm": "충주",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "100414",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044010",
+    "obsnm": "괴산군(청천면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100403",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044020",
+    "obsnm": "충주시(수안보면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100412",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044030",
+    "obsnm": "괴산군(연풍초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100407",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044060",
+    "obsnm": "보은군(법주분교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100401",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044080",
+    "obsnm": "상주시(입석분교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100405",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044090",
+    "obsnm": "보은군(법주사)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100401",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044100",
+    "obsnm": "괴산군(고마리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100408",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044110",
+    "obsnm": "청주시(성대리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100402",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044120",
+    "obsnm": "충주시(대곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100413",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044130",
+    "obsnm": "충주시(향산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100408",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044140",
+    "obsnm": "괴산군(오가리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101404",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044150",
+    "obsnm": "음성군(음성고교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100410",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044160",
+    "obsnm": "괴산군(송면중교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100405",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044170",
+    "obsnm": "괴산군(문당리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100404",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044180",
+    "obsnm": "보은군(탁주리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100401",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044270",
+    "obsnm": "송면",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100405",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044280",
+    "obsnm": "미원",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100402",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044282",
+    "obsnm": "내속리",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100401",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044284",
+    "obsnm": "압항천",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100404",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044285",
+    "obsnm": "고성교",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100403",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10044286",
+    "obsnm": "후영교",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100406",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10054010",
+    "obsnm": "원주시(법천교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100505",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10054020",
+    "obsnm": "충주시(엄정면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100502",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10054030",
+    "obsnm": "충주시(용대리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100503",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10061114",
+    "obsnm": "원주",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "100606",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10064020",
+    "obsnm": "횡성군(횡성군청)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100605",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10064030",
+    "obsnm": "양평군(양동주민자치센터)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100607",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10064040",
+    "obsnm": "횡성군(청일면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100601",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10064050",
+    "obsnm": "원주시(지정면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100608",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10064060",
+    "obsnm": "원주시(문막교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100610",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10064070",
+    "obsnm": "원주시(서곡초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100609",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10064080",
+    "obsnm": "횡성군(우항리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100604",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10064090",
+    "obsnm": "원주시(흥양초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100606",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10064100",
+    "obsnm": "횡성군(춘당리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100601",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10064110",
+    "obsnm": "횡성군(갑천리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100601",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10064120",
+    "obsnm": "횡성군(횡성댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100602",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10071202",
+    "obsnm": "양평",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "100718",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10071203",
+    "obsnm": "이천",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "100714",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10074010",
+    "obsnm": "양평군(양평교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100718",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10074030",
+    "obsnm": "여주시(여주대교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100708",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10074040",
+    "obsnm": "양평군(청운면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100716",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10074050",
+    "obsnm": "음성군(생극면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100704",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10074060",
+    "obsnm": "이천시(이천남초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100713",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10074070",
+    "obsnm": "여주시(금당초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100706",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10074080",
+    "obsnm": "안성시(삼죽초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100702",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10074090",
+    "obsnm": "이천시(장천초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100703",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10074100",
+    "obsnm": "여주시(주암리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100707",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10074110",
+    "obsnm": "광주시(검천리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100719",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10074120",
+    "obsnm": "여주시(상품중교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100715",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10094010",
+    "obsnm": "화천군(평화의댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100903",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10094020",
+    "obsnm": "화천군(풍산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "100903",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10104010",
+    "obsnm": "화천군(화천군청)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101008",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10104020",
+    "obsnm": "화천군(다목초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101008",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10104030",
+    "obsnm": "양구군(방산초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101003",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10104040",
+    "obsnm": "화천군(명월리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101010",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10104050",
+    "obsnm": "화천군(화천댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101006",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10104060",
+    "obsnm": "양구군(금악리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101003",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10104070",
+    "obsnm": "춘천시(지촌초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101010",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10104080",
+    "obsnm": "화천군(상승초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101008",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10104170",
+    "obsnm": "수입천",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101003",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10104171",
+    "obsnm": "양구서천",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101004",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10104172",
+    "obsnm": "용신교",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101008",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10104173",
+    "obsnm": "지촌천",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101009",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10104174",
+    "obsnm": "약수교",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101004",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10114030",
+    "obsnm": "인제군(서성초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101102",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10114040",
+    "obsnm": "인제군(한계초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101103",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10114050",
+    "obsnm": "인제군(백담산장)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10114070",
+    "obsnm": "인제군(덕적리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101104",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10114080",
+    "obsnm": "인제군(용대초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101103",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10121211",
+    "obsnm": "인제",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "101206",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124020",
+    "obsnm": "인제군(신남중교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101206",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124050",
+    "obsnm": "춘천시(추곡초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101207",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124060",
+    "obsnm": "인제군(남전리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101206",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124080",
+    "obsnm": "인제군(현리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101204",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124090",
+    "obsnm": "홍천군(창촌리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101201",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124110",
+    "obsnm": "인제군(진동리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101204",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124120",
+    "obsnm": "홍천군(명개리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101201",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124130",
+    "obsnm": "인제군(신남리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101206",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124140",
+    "obsnm": "인제군(상남초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101202",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124150",
+    "obsnm": "인제군(귀둔리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101205",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124160",
+    "obsnm": "홍천군(명개리2)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101201",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124170",
+    "obsnm": "춘천시(천전리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101208",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124175",
+    "obsnm": "지내천",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101208",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10124180",
+    "obsnm": "춘천시(소양강댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101207",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10131101",
+    "obsnm": "춘천",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "101302",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10134010",
+    "obsnm": "춘천시(소양2교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101302",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10134020",
+    "obsnm": "가평군(가평교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101306",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10134030",
+    "obsnm": "가평군(화악교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101306",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10134045",
+    "obsnm": "목동교",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101306",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10141212",
+    "obsnm": "홍천",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "101408",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10144010",
+    "obsnm": "홍천군(홍천농고)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101406",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10144020",
+    "obsnm": "홍천군(서석면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101401",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10144040",
+    "obsnm": "홍천군(내촌면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101402",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10144050",
+    "obsnm": "홍천군(반곡교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101412",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10144060",
+    "obsnm": "홍천군(매산초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101411",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10144070",
+    "obsnm": "홍천군(삼포초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101405",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10144080",
+    "obsnm": "홍천군(노천초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101407",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10144090",
+    "obsnm": "홍천군(북방리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101409",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10144100",
+    "obsnm": "홍천군(두촌중교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101403",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10144165",
+    "obsnm": "홍천강(성포교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101404",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10144172",
+    "obsnm": "화천천",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101008",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10144180",
+    "obsnm": "홍천강(한덕교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101413",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10154010",
+    "obsnm": "가평군(하면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101503",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10154020",
+    "obsnm": "가평군(신청평대교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101506",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10154030",
+    "obsnm": "가평군(중미산)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101507",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10154035",
+    "obsnm": "산장제1교",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101504",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10164010",
+    "obsnm": "광주시(광주시청)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101603",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10164020",
+    "obsnm": "광주시(남한산초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101605",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10164030",
+    "obsnm": "용인시(포곡초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101601",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10164040",
+    "obsnm": "용인시(운학초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101601",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10164050",
+    "obsnm": "용인시(모현면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101601",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10164060",
+    "obsnm": "용인시(용동중교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101601",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10164070",
+    "obsnm": "용인시(역삼동주민센터)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101601",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10164075",
+    "obsnm": "경안교",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101603",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10164080",
+    "obsnm": "광주시(경안교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101603",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10174020",
+    "obsnm": "남양주시(팔당댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101701",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10181108",
+    "obsnm": "서울",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "101809",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184010",
+    "obsnm": "의정부시(중앙초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101808",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184020",
+    "obsnm": "포천시(내촌면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101802",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184040",
+    "obsnm": "성남시(한국학중앙연구원)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101805",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184060",
+    "obsnm": "남양주시(금곡초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101801",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184080",
+    "obsnm": "서울시(구로구청)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101816",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184090",
+    "obsnm": "안양시(충훈1교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101815",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184100",
+    "obsnm": "서울시(대곡교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101806",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184110",
+    "obsnm": "남양주시(진관교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101803",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184120",
+    "obsnm": "포천시(진목리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101802",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184125",
+    "obsnm": "의정부시(도봉차량기지)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101808",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184130",
+    "obsnm": "성남시(대장동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101804",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184140",
+    "obsnm": "서울시(송정동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101810",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184150",
+    "obsnm": "과천시(한국수자원공사)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101806",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184160",
+    "obsnm": "부천시(부안초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101815",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184170",
+    "obsnm": "군포시(군포1동주민센터)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101814",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184180",
+    "obsnm": "성남시(성남북초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101805",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184190",
+    "obsnm": "서울시(동막골주차장)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101810",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184200",
+    "obsnm": "서울시(월계2교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101810",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184210",
+    "obsnm": "의왕시(포일동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101814",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184220",
+    "obsnm": "남양주시(진접읍사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101802",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10184230",
+    "obsnm": "성남시(구미초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101804",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10194010",
+    "obsnm": "김포시(김포시청)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101903",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10194020",
+    "obsnm": "귤현보",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101903",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10194030",
+    "obsnm": "아라김포TM",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101904",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10204010",
+    "obsnm": "연천군(고문분교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102215",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10204020",
+    "obsnm": "연천군(상리초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102214",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10214010",
+    "obsnm": "연천군(임진교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102109",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10214020",
+    "obsnm": "연천군(횡산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102108",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10214030",
+    "obsnm": "연천군(군남댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102108",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10221095",
+    "obsnm": "철원",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "102204",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10221098",
+    "obsnm": "동두천",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "102213",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10224010",
+    "obsnm": "포천시(용담교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102204",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10224020",
+    "obsnm": "포천시(영송리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102210",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10224030",
+    "obsnm": "철원군(청양리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102202",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10224040",
+    "obsnm": "포천시(포천노곡초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102206",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10224050",
+    "obsnm": "양주시(봉암초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102213",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10224060",
+    "obsnm": "포천시(포천삼정초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102213",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10224070",
+    "obsnm": "포천시(송우초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102208",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10224080",
+    "obsnm": "철원군(오덕초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102203",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10224090",
+    "obsnm": "포천시(화현초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102209",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10224100",
+    "obsnm": "철원군(서면초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102202",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10231099",
+    "obsnm": "파주",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "102304",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10234010",
+    "obsnm": "파주시(통일대교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102304",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10234020",
+    "obsnm": "파주시(법원리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102306",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10234030",
+    "obsnm": "파주시(신산초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102305",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "10234040",
+    "obsnm": "파주시(용연초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102303",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11011119",
+    "obsnm": "수원",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "110112",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11014010",
+    "obsnm": "평택시(진위면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "110114",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11014020",
+    "obsnm": "안성시(안성시청)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "110101",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11014030",
+    "obsnm": "용인시(원삼면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "110102",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11014040",
+    "obsnm": "화성시(양감면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "110115",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11014050",
+    "obsnm": "천안시(대홍초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "110105",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11014060",
+    "obsnm": "화성시(수원대학교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "110113",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11014070",
+    "obsnm": "평택시(회화리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "110114",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11014080",
+    "obsnm": "평택시(군문교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "110107",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11014090",
+    "obsnm": "용인시(신갈저수지)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "110110",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11014100",
+    "obsnm": "용인시(이동면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "110109",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11014110",
+    "obsnm": "천안시(성거읍사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "110105",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11014120",
+    "obsnm": "안성시(삼암리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "110103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11014130",
+    "obsnm": "안성시(안성서운중교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "110104",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "11014140",
+    "obsnm": "파주시(적암초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "102301",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "안성천",
+    "obscd": "11111   ",
+    "obsnm": "대구(기)",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "11111 ",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강서해",
+    "obscd": "12011102",
+    "obsnm": "백령도",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "120108",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강서해",
+    "obscd": "12011112",
+    "obsnm": "인천",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "120102",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강서해",
+    "obscd": "12011201",
+    "obsnm": "강화",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "120104",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강서해",
+    "obscd": "12014010",
+    "obsnm": "아라인천TM",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "120102",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강서해",
+    "obscd": "12024010",
+    "obsnm": "안산시(안산호동초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "120201",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강서해",
+    "obscd": "12024020",
+    "obsnm": "안산시(장상동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "120201",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강동해",
+    "obscd": "13011090",
+    "obsnm": "속초",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "130104",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강동해",
+    "obscd": "13014010",
+    "obsnm": "양양군(갈천리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "130106",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강",
+    "obscd": "13014020",
+    "obsnm": "인제군(한계령)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "101103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강동해",
+    "obscd": "13021104",
+    "obsnm": "북강릉",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "130202",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강동해",
+    "obscd": "13021105",
+    "obsnm": "강릉",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "130204",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강동해",
+    "obscd": "13021106",
+    "obsnm": "동해",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "130207",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "한강동해",
+    "obscd": "13024010",
+    "obsnm": "강릉시(소금강분소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "130201",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "한강동해",
+    "obscd": "13024030",
+    "obsnm": "동해시(달방댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "130207",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "한강동해",
+    "obscd": "13034010",
+    "obsnm": "삼척시(심포리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "130301",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20011216",
+    "obsnm": "태백",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "200101",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20011271",
+    "obsnm": "봉화",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "200107",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014010",
+    "obsnm": "봉화군(재산면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200106",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014020",
+    "obsnm": "안동시(석동동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200111",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014030",
+    "obsnm": "안동시(서부리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200111",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014040",
+    "obsnm": "봉화군(애당리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200107",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014050",
+    "obsnm": "안동시(월곡초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200111",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014060",
+    "obsnm": "봉화군(풍호리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200108",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014070",
+    "obsnm": "태백시(태백시청)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200101",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014080",
+    "obsnm": "봉화군(석포초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200102",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014090",
+    "obsnm": "봉화군(분천리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014110",
+    "obsnm": "안동시(의촌리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200111",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014120",
+    "obsnm": "봉화군(대현리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200102",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014130",
+    "obsnm": "봉화군(갈산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200106",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014140",
+    "obsnm": "봉화군(고선리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200104",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014150",
+    "obsnm": "현동",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "200106",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014160",
+    "obsnm": "태백시(소도동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200101",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014170",
+    "obsnm": "봉화군(관창리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200108",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014180",
+    "obsnm": "안동시(기사리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200111",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014190",
+    "obsnm": "봉화군(서동리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200107",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014200",
+    "obsnm": "태백시(문곡동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200101",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014210",
+    "obsnm": "울진군(전곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200103",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20014230",
+    "obsnm": "영천시(화남면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201204",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20021276",
+    "obsnm": "청송군",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "200210",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024020",
+    "obsnm": "안동시(당북동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200304",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024030",
+    "obsnm": "청송군(현서면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200213",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024050",
+    "obsnm": "안동시(묵계교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200214",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024060",
+    "obsnm": "안동시(중평리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200211",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024070",
+    "obsnm": "진보2",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "200207",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024080",
+    "obsnm": "청송군(덕리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200210",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024090",
+    "obsnm": "청송군(대전리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200208",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024100",
+    "obsnm": "영양군(현리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200203",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024110",
+    "obsnm": "영양군(답곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200206",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024120",
+    "obsnm": "영양군(도곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200203",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024130",
+    "obsnm": "청송군(도평리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200213",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024140",
+    "obsnm": "청송군(월전리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200207",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024150",
+    "obsnm": "청송군(상의리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200208",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024160",
+    "obsnm": "영양군(송하리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200202",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024170",
+    "obsnm": "청송군(성재리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200212",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024180",
+    "obsnm": "청송군(갈천리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200212",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20024190",
+    "obsnm": "청송군(무계리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200212",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20031136",
+    "obsnm": "안동",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "200304",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20034010",
+    "obsnm": "의성군(풍지교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200308",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20034020",
+    "obsnm": "의성군(윤암리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200302",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20034030",
+    "obsnm": "안동시(만운리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200305",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20034040",
+    "obsnm": "안동시(망호리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200303",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20041272",
+    "obsnm": "영주",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "200405",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20044010",
+    "obsnm": "영주시(서천교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200407",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20044020",
+    "obsnm": "영주시(부석중고교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200401",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20044030",
+    "obsnm": "문경시(동로면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200414",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20044050",
+    "obsnm": "영주시(수철리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200405",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20044060",
+    "obsnm": "경천댐",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "200413",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20044070",
+    "obsnm": "예천군(두천리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200414",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20044080",
+    "obsnm": "예천군(고평교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200417",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20044090",
+    "obsnm": "예천군(은풍면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200411",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20044100",
+    "obsnm": "영주시(성내리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200405",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20044110",
+    "obsnm": "봉화군(봉화대교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200402",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20044120",
+    "obsnm": "영주시(영주댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200407",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20044130",
+    "obsnm": "봉화군(적덕리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200401",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20044140",
+    "obsnm": "봉화군(운계리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200403",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20051273",
+    "obsnm": "문경",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "200507",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20054010",
+    "obsnm": "문경시(농암리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200501",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20054020",
+    "obsnm": "문경시(김용리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200507",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20054030",
+    "obsnm": "상주시(하송리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200505",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20054040",
+    "obsnm": "상주시(이안교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200506",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20054060",
+    "obsnm": "상주시(화북초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200501",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20054070",
+    "obsnm": "문경시(진안리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200503",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20054080",
+    "obsnm": "문경시(화산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200501",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20061137",
+    "obsnm": "상주",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "200602",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20064010",
+    "obsnm": "상주시(후천교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200602",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20064020",
+    "obsnm": "상주시(외서면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200603",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20074010",
+    "obsnm": "예천군(상풍교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200702",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20081278",
+    "obsnm": "의성",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "200807",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084010",
+    "obsnm": "의성군(도서리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200807",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084020",
+    "obsnm": "군위군(정리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200805",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084030",
+    "obsnm": "의성군(안계면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200809",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084050",
+    "obsnm": "군위군(고곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200804",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084060",
+    "obsnm": "군위군(효령교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200804",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084070",
+    "obsnm": "군위군(대율초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200804",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084080",
+    "obsnm": "우보",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200803",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084090",
+    "obsnm": "군위군(화본리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200803",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084100",
+    "obsnm": "군위군(화수리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200802",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084110",
+    "obsnm": "군위군(고로면)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200802",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084130",
+    "obsnm": "군위군(읍내리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200802",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084140",
+    "obsnm": "의성군(도원리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200808",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084150",
+    "obsnm": "군위군(무성리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200805",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084160",
+    "obsnm": "군위군(미성교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200802",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084170",
+    "obsnm": "군위군(군위댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200801",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20084180",
+    "obsnm": "군위군(양지리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200801",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20094010",
+    "obsnm": "의성군(낙단교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200902",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20094020",
+    "obsnm": "구미시(일선교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "200902",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20104010",
+    "obsnm": "김천시(부곡동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201004",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20104020",
+    "obsnm": "김천시(지례면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201003",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20104030",
+    "obsnm": "김천시(월곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201001",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20104040",
+    "obsnm": "김천시(파천리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201001",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20104050",
+    "obsnm": "구미시(선주교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201008",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20104060",
+    "obsnm": "김천시(김천부항댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201002",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20111279",
+    "obsnm": "구미",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "201101",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20114010",
+    "obsnm": "칠곡군(호국의다리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201104",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20114020",
+    "obsnm": "구미시(장천초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201102",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20114030",
+    "obsnm": "성주군(성주대교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201104",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20114040",
+    "obsnm": "구미시(구미대교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20121143",
+    "obsnm": "대구",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "201216",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20121176",
+    "obsnm": "대구(기)",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "201211",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20121281",
+    "obsnm": "영천",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "201206",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124010",
+    "obsnm": "영천시(영동교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201205",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124020",
+    "obsnm": "포항시(죽장초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201201",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124030",
+    "obsnm": "영천시(화성리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201205",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124035",
+    "obsnm": "포항시(가사리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201201",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124037",
+    "obsnm": "포항시(죽장면)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201201",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124040",
+    "obsnm": "경산시(자인중학교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201209",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124060",
+    "obsnm": "신천",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "201215",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124070",
+    "obsnm": "영천시(치산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201205",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124080",
+    "obsnm": "대구시(오리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201215",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124090",
+    "obsnm": "대구시(신암동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201214",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124100",
+    "obsnm": "영천시(정각리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201204",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124118",
+    "obsnm": "영천시(영천댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201201",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124120",
+    "obsnm": "영천시(가수리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201203",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124130",
+    "obsnm": "영천시(금창교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201207",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124150",
+    "obsnm": "대구시(성동교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201209",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124160",
+    "obsnm": "칠곡군(금암리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201217",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124170",
+    "obsnm": "경산시(와촌초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201208",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124190",
+    "obsnm": "포항시(지동리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201201",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124200",
+    "obsnm": "영천시(보현산댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201204",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20124210",
+    "obsnm": "영천시(굼이교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201204",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20134010",
+    "obsnm": "고령군(회천교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201303",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20134020",
+    "obsnm": "합천군(야로면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201304",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20134030",
+    "obsnm": "성주군(옥화리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201302",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20134040",
+    "obsnm": "성주군(신파리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201302",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20144010",
+    "obsnm": "대구시(성하리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201404",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20144020",
+    "obsnm": "대구시(사문진교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201402",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20144030",
+    "obsnm": "고령군(고령교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201403",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20151284",
+    "obsnm": "거창",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "201505",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20154010",
+    "obsnm": "거창군(산포리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201501",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20154020",
+    "obsnm": "거창군(병곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201503",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20154030",
+    "obsnm": "거창군(농산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201503",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20154040",
+    "obsnm": "거창군(거열교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201504",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20154050",
+    "obsnm": "거창군(노현리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201501",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20154060",
+    "obsnm": "거창군(덕산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201505",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20154070",
+    "obsnm": "거창군(우혜리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201506",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20154080",
+    "obsnm": "거창군(지산교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201506",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20161285",
+    "obsnm": "합천",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "201602",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20164020",
+    "obsnm": "합천군(남정교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201602",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20164030",
+    "obsnm": "합천군(황강교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201604",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20174010",
+    "obsnm": "창녕군(본초리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201704",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20174020",
+    "obsnm": "의령군(부림면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201703",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20174030",
+    "obsnm": "의령군(청계리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201703",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20174040",
+    "obsnm": "합천군(적포교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201701",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20181264",
+    "obsnm": "함양군",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "201803",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20181289",
+    "obsnm": "산청",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "201806",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184020",
+    "obsnm": "마천2",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "201805",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184060",
+    "obsnm": "남원시(화수리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201804",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184070",
+    "obsnm": "함양군(중남리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201801",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184100",
+    "obsnm": "산청군(홍계리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201811",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184110",
+    "obsnm": "산청군(상중리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201808",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184120",
+    "obsnm": "수곡2",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "201814",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184130",
+    "obsnm": "산청군(경호교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201806",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184140",
+    "obsnm": "산청군(창촌리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201813",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184150",
+    "obsnm": "함양군(삼정리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201805",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184160",
+    "obsnm": "산청군(동당리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201812",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184170",
+    "obsnm": "합천군(소오리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201809",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184180",
+    "obsnm": "남원시(운봉읍)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201804",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184190",
+    "obsnm": "함양군(의탄리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201805",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184200",
+    "obsnm": "함양군(금천리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201802",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184210",
+    "obsnm": "남원시(덕동리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201804",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184220",
+    "obsnm": "남원시(의지리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201804",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184230",
+    "obsnm": "함양군(운곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201801",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184240",
+    "obsnm": "산청군(내대리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201812",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184250",
+    "obsnm": "함양군(용평리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201803",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184260",
+    "obsnm": "산청군(내원리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201811",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184270",
+    "obsnm": "함양군(화촌리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201805",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184280",
+    "obsnm": "하동군(위태리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201813",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184290",
+    "obsnm": "하동군(대곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201813",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184300",
+    "obsnm": "진주시(자매리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201810",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184310",
+    "obsnm": "산청군(실매리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201808",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184320",
+    "obsnm": "산청군(하정리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201809",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184350",
+    "obsnm": "산청군(장천리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201808",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20184360",
+    "obsnm": "산청군(향양리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201806",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20191192",
+    "obsnm": "진주",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "201901",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20191263",
+    "obsnm": "의령군",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "201907",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20194020",
+    "obsnm": "진주시(장대동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201901",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20194030",
+    "obsnm": "진주시(운천리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201904",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20194040",
+    "obsnm": "함안군(대사교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201909",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20194050",
+    "obsnm": "의령군(정암교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201905",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20194060",
+    "obsnm": "의령군(성산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201910",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20194070",
+    "obsnm": "의령군(칠곡초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201907",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20194075",
+    "obsnm": "고성군(두문교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201902",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20204010",
+    "obsnm": "창녕군(영산면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202004",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20204020",
+    "obsnm": "창원시(수산대교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202010",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20204030",
+    "obsnm": "창녕군(청암리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202005",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20204040",
+    "obsnm": "함안군(계내리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202004",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20204050",
+    "obsnm": "밀양시(내진초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202007",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20211288",
+    "obsnm": "밀양",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "202109",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20214020",
+    "obsnm": "밀양시(남포동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202109",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20214030",
+    "obsnm": "밀양시(용전리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202106",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20214040",
+    "obsnm": "청도군(삼신리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202104",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20214050",
+    "obsnm": "경산시(곡신리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "201209",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20214060",
+    "obsnm": "경주시(내칠리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202101",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20214090",
+    "obsnm": "청도군(현리리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20214100",
+    "obsnm": "양산시(선리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202105",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20214110",
+    "obsnm": "밀양시(밀양댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202105",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20214120",
+    "obsnm": "청도군(신원리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202101",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20214130",
+    "obsnm": "청도군(운문댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202104",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20214135",
+    "obsnm": "경주시(대현리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202101",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20214140",
+    "obsnm": "울산시(이천리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202105",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20221253",
+    "obsnm": "김해시",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "202207",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20221257",
+    "obsnm": "양산시",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "202204",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20224010",
+    "obsnm": "양산시(상북면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202203",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20224030",
+    "obsnm": "김해시(전하동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202206",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20224040",
+    "obsnm": "양산시(양산교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202204",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20224050",
+    "obsnm": "밀양시(삼랑진교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202201",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강",
+    "obscd": "20224060",
+    "obsnm": "부산시(구포대교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "202208",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21011283",
+    "obsnm": "경주시",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "210101",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21014010",
+    "obsnm": "포항시(현내리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "210107",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21014020",
+    "obsnm": "경주시(시래동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "210103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21014040",
+    "obsnm": "경주시(신평리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "210102",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21014050",
+    "obsnm": "포항시(용기리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "210107",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21014060",
+    "obsnm": "경주시(옥산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "210106",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21014070",
+    "obsnm": "경주시(서천교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "210108",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21014080",
+    "obsnm": "경주시(검단리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "210108",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21014090",
+    "obsnm": "울산시(봉월초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "210101",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21014100",
+    "obsnm": "경주시(달성교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "210107",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21014110",
+    "obsnm": "경주시(화산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "210109",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21014120",
+    "obsnm": "경주시(박달리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "210103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21014130",
+    "obsnm": "경주시(덕동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "210104",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "형산강",
+    "obscd": "21014140",
+    "obsnm": "경주시(국당리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "210109",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "태화강",
+    "obscd": "22011152",
+    "obsnm": "울산",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "220106",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "태화강",
+    "obscd": "22014010",
+    "obsnm": "울산시(덕현리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "220101",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "태화강",
+    "obscd": "22014020",
+    "obsnm": "울산시(신답교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "220105",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "태화강",
+    "obscd": "22014030",
+    "obsnm": "울산시(삼동초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "220102",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "태화강",
+    "obscd": "22014050",
+    "obsnm": "경주시(연안리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "220105",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "태화강",
+    "obscd": "22014054",
+    "obsnm": "울산시(사연댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "220103",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "태화강",
+    "obscd": "22014060",
+    "obsnm": "울산시(대암댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "220102",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "태화강",
+    "obscd": "22014080",
+    "obsnm": "울산시(태화교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "220106",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "태화강",
+    "obscd": "22014090",
+    "obsnm": "울산시(사연교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "220101",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "회야ㆍ수영",
+    "obscd": "23014010",
+    "obsnm": "양산시(삼호동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "230102",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "회야ㆍ수영",
+    "obscd": "23014011",
+    "obsnm": "울산시(선암댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "230101",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "회야ㆍ수영",
+    "obscd": "23021159",
+    "obsnm": "부산",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "230206",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강동해",
+    "obscd": "24011115",
+    "obsnm": "울릉도",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "240111",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강동해",
+    "obscd": "24011130",
+    "obsnm": "울진",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "240102",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강동해",
+    "obscd": "24011277",
+    "obsnm": "영덕",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "240110",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강동해",
+    "obscd": "24014010",
+    "obsnm": "영양군(신원리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "240103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "낙동강동해",
+    "obscd": "24021138",
+    "obsnm": "포항",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "240208",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강남해",
+    "obscd": "25021295",
+    "obsnm": "남해",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "250202",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강남해",
+    "obscd": "25031294",
+    "obsnm": "거제",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "250302",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강남해",
+    "obscd": "25041155",
+    "obsnm": "창원",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "250406",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강남해",
+    "obscd": "25041162",
+    "obsnm": "통영",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "250403",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강남해",
+    "obscd": "25041255",
+    "obsnm": "북창원",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "250407",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "낙동강남해",
+    "obscd": "25044010",
+    "obsnm": "부산시(을숙도)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "250408",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30011248",
+    "obsnm": "장수",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "300101",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30014010",
+    "obsnm": "진안군(마을지원센터)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300105",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30014020",
+    "obsnm": "무주군(안성초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30014030",
+    "obsnm": "용담",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "300108",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30014040",
+    "obsnm": "장수군(장수초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300101",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30014080",
+    "obsnm": "진안군(대불리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300107",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30014120",
+    "obsnm": "무주군(원통사)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30014140",
+    "obsnm": "진안군(황금리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300106",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30014150",
+    "obsnm": "진안군(주평리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300105",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30014160",
+    "obsnm": "장수군(장판리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300101",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30014170",
+    "obsnm": "진안군(신괴리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300108",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30014180",
+    "obsnm": "장수군(삼봉리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300102",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30014190",
+    "obsnm": "장수군(원촌리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300103",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30014210",
+    "obsnm": "진안군(주양리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300107",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30034010",
+    "obsnm": "무주군(무주중앙초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300303",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30034020",
+    "obsnm": "무주군(적상초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300303",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30034030",
+    "obsnm": "무주군(삼가리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300303",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30034040",
+    "obsnm": "무주군(구천정수장)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300301",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30034050",
+    "obsnm": "무주군(증산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300301",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30034060",
+    "obsnm": "무주군(기곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300302",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30041238",
+    "obsnm": "금산",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "300403",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30044030",
+    "obsnm": "금산군(선원리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300403",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30044040",
+    "obsnm": "영동군(산막리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300406",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30051135",
+    "obsnm": "추풍령",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "300501",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30054010",
+    "obsnm": "상주시(삼포리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300502",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30054020",
+    "obsnm": "영동군(궁촌리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300501",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30054030",
+    "obsnm": "영동군(남성리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300501",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30054040",
+    "obsnm": "상주시(화동초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300502",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30054050",
+    "obsnm": "상주시(화령초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300502",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30054060",
+    "obsnm": "영동군(웅북리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300502",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30054070",
+    "obsnm": "상주시(득수리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300503",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30054080",
+    "obsnm": "영동군(궁촌리2)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300502",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30064020",
+    "obsnm": "옥천군(원동리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300601",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30071226",
+    "obsnm": "보은",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "300703",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30074010",
+    "obsnm": "옥천군(청산초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300706",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30074030",
+    "obsnm": "보은군(삼산초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300701",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30074040",
+    "obsnm": "보은",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "300701",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30074050",
+    "obsnm": "보은군(관기초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300704",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30074060",
+    "obsnm": "보은군(구병리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300704",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30074070",
+    "obsnm": "옥천군(도로관리사업소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300703",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30074080",
+    "obsnm": "보은군(동정리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300702",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30074090",
+    "obsnm": "보은군(이원리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300701",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30074100",
+    "obsnm": "옥천군(묘금리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300706",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30074110",
+    "obsnm": "보은군(송죽초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300703",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30074130",
+    "obsnm": "보은군(삼가분교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300704",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30074140",
+    "obsnm": "보은군(신함리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300701",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30074150",
+    "obsnm": "옥천군(산계리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300706",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강서해",
+    "obscd": "30074160",
+    "obsnm": "부여군(삼산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "320305",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30084010",
+    "obsnm": "옥천",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "300803",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30084030",
+    "obsnm": "옥천군(안내초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300801",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30084040",
+    "obsnm": "옥천군(대정리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300804",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30084050",
+    "obsnm": "금산군(마전리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300802",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30084060",
+    "obsnm": "금산군(상곡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300802",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30084070",
+    "obsnm": "청주시(문화재조사연구단)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300805",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30084080",
+    "obsnm": "청원군(상장리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300804",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30084090",
+    "obsnm": "옥천군(인포리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300801",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30091133",
+    "obsnm": "대전",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "300906",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30094010",
+    "obsnm": "금산군(신대리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300903",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30094020",
+    "obsnm": "대전시(원촌교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300906",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30094030",
+    "obsnm": "대전시(두계교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300901",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30094040",
+    "obsnm": "대전시(만년교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300906",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30094050",
+    "obsnm": "대전시(인창교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "300904",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30104010",
+    "obsnm": "세종시(부강면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301002",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30111131",
+    "obsnm": "청주",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "301113",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30114010",
+    "obsnm": "천안시(병천초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301111",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30114020",
+    "obsnm": "청주시(흥덕교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301110",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30114030",
+    "obsnm": "진천군(진천여중)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301104",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30114040",
+    "obsnm": "청주시(가덕초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301110",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30114050",
+    "obsnm": "음성군(대소보건지소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301102",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30114060",
+    "obsnm": "증평군(반탄교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301107",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30114070",
+    "obsnm": "세종시(농정원)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301114",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30114090",
+    "obsnm": "음성군(쌍봉리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301102",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30114100",
+    "obsnm": "천안시(화청교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301112",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30114110",
+    "obsnm": "옥산",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301112",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30114120",
+    "obsnm": "초평",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301106",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30121236",
+    "obsnm": "부여",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "301214",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30121239",
+    "obsnm": "세종",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "301203",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30124010",
+    "obsnm": "공주시(금강교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301205",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30124020",
+    "obsnm": "부여군(홍산초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301212",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30124040",
+    "obsnm": "청양군(청양읍사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301209",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30124050",
+    "obsnm": "청양군(119안전센터)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301208",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30124060",
+    "obsnm": "공주시(정안면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301205",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30124070",
+    "obsnm": "공주시(반포중)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301202",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30124080",
+    "obsnm": "공주시(복룡리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301213",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30124090",
+    "obsnm": "부여군(백제교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301214",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30124100",
+    "obsnm": "공주시(유구초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301206",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30124110",
+    "obsnm": "세종시(문성교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301203",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30124120",
+    "obsnm": "우성",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301206",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30134010",
+    "obsnm": "논산시(연산중)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301303",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30134020",
+    "obsnm": "완주군(장선초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301301",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30134030",
+    "obsnm": "탑정",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "301303",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30134040",
+    "obsnm": "논산시(동산초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301301",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30134050",
+    "obsnm": "논산시(토양리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301305",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30144010",
+    "obsnm": "논산시(황산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301401",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30144020",
+    "obsnm": "익산시(함열초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301401",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30144030",
+    "obsnm": "서천군(망월리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301403",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30144040",
+    "obsnm": "서천군(충남디자인예술고)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301403",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강",
+    "obscd": "30144050",
+    "obsnm": "익산시(연동리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "301401",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31011101",
+    "obsnm": "홍성",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "310101",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31011232",
+    "obsnm": "천안",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "310111",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014010",
+    "obsnm": "홍성군(홍성초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310101",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014020",
+    "obsnm": "예산군(예산국토)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310108",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014030",
+    "obsnm": "예산군(덕산면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310101",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014040",
+    "obsnm": "삽교호",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "310116",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014050",
+    "obsnm": "예당",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "310108",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014060",
+    "obsnm": "궁평",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "310113",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014070",
+    "obsnm": "아산",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "310114",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014090",
+    "obsnm": "당진시(순성초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310116",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014100",
+    "obsnm": "청양군(가남초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310104",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014110",
+    "obsnm": "예산군(신양리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310106",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014120",
+    "obsnm": "아산시(초사초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310114",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014130",
+    "obsnm": "아산시(동방초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310111",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014140",
+    "obsnm": "천안시(신흥교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310110",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014150",
+    "obsnm": "아산시(강청교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310114",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014170",
+    "obsnm": "대흥",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310107",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014180",
+    "obsnm": "송석",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310105",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014190",
+    "obsnm": "예산2",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310108",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014192",
+    "obsnm": "예산군(은사교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310107",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014195",
+    "obsnm": "신대교",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310107",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "삽교천",
+    "obscd": "31014198",
+    "obsnm": "배약교",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "310107",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "금강서해",
+    "obscd": "32021129",
+    "obsnm": "서산",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "320204",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "금강서해",
+    "obscd": "32031140",
+    "obsnm": "군산",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "320309",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "금강서해",
+    "obscd": "32031235",
+    "obsnm": "보령",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "320304",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "금강서해",
+    "obscd": "32034010",
+    "obsnm": "보령시(미산면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "320305",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강서해",
+    "obscd": "32034020",
+    "obsnm": "보령시(미산초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "320305",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "금강서해",
+    "obscd": "32034050",
+    "obsnm": "보령시(보령댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "320306",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "금강서해",
+    "obscd": "32034060",
+    "obsnm": "보령시(도화담리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "320305",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33011146",
+    "obsnm": "전주",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "330109",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33014010",
+    "obsnm": "완주군(고산중교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330105",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33014020",
+    "obsnm": "군산시(임피초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330112",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33014030",
+    "obsnm": "경천",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "330103",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33014040",
+    "obsnm": "대아",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "330101",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33014050",
+    "obsnm": "동상",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "330101",
+    "mngorg": "한국농어촌공사"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33014060",
+    "obsnm": "대천",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330111",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33014070",
+    "obsnm": "완주군(구이초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330107",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33014080",
+    "obsnm": "김제시(용지초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330113",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33014090",
+    "obsnm": "익산시(미륵초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330112",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33014100",
+    "obsnm": "전주시(미산교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330109",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33014110",
+    "obsnm": "완주군(용봉교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330105",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33014120",
+    "obsnm": "완주군(용진초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330104",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33021245",
+    "obsnm": "정읍",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "330203",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33024020",
+    "obsnm": "김제시(금구초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330206",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33024030",
+    "obsnm": "정읍시(고부초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330205",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33024040",
+    "obsnm": "김제시(김제중앙중교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330207",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33024050",
+    "obsnm": "정읍시(태인중교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330202",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33024070",
+    "obsnm": "정읍시(산외중교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330201",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33024080",
+    "obsnm": "정읍시(정읍북초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330203",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33031243",
+    "obsnm": "부안",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "330302",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33034030",
+    "obsnm": "부안군(부안댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330303",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "33034040",
+    "obsnm": "부안군(부안청림천문대)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330301",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40011244",
+    "obsnm": "임실",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "400104",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40014050",
+    "obsnm": "순창군(시산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400107",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40014060",
+    "obsnm": "임실군(용암리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400105",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40014070",
+    "obsnm": "진안군(도통리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400103",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40024010",
+    "obsnm": "강진",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "400201",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40024020",
+    "obsnm": "임실군(섬진강댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400201",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40024030",
+    "obsnm": "임실군(일중리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400201",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40024050",
+    "obsnm": "순창군(평남리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400203",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40024060",
+    "obsnm": "임실군(청웅면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400201",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40034010",
+    "obsnm": "임실군(문화체육센터)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400301",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40034020",
+    "obsnm": "순창군(현포리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400303",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40034030",
+    "obsnm": "임실군(오봉리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400301",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40041254",
+    "obsnm": "순창군",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "400402",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40044010",
+    "obsnm": "곡성군(옥과톨게이트)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400403",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40044020",
+    "obsnm": "순창",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "400402",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40044030",
+    "obsnm": "순창군(옥천교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400402",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40044040",
+    "obsnm": "순창군(유적교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400401",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40044060",
+    "obsnm": "남원시(신덕리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400404",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40044070",
+    "obsnm": "곡성군(괴소리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400403",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40051247",
+    "obsnm": "남원",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "400504",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40054020",
+    "obsnm": "남원시(동림교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400504",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40054030",
+    "obsnm": "장수군(동화저수지)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400502",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40054040",
+    "obsnm": "남원시(요천대교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400504",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40064010",
+    "obsnm": "곡성군(고달교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400601",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40074020",
+    "obsnm": "복내",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "400703",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "40074030",
+    "obsnm": "보성",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "330108",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40074050",
+    "obsnm": "화순군(동복댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400705",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40074060",
+    "obsnm": "보성군(복내리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400703",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40074070",
+    "obsnm": "순천시(우산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400707",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40074080",
+    "obsnm": "순천시(주암댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400707",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40074082",
+    "obsnm": "장흥군(봉동리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400702",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40074090",
+    "obsnm": "보성군(보성강댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400703",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강남해",
+    "obscd": "40074092",
+    "obsnm": "보성강댐",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "410106",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40074126",
+    "obsnm": "웅치",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400701",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40074127",
+    "obsnm": "장평",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400701",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40074140",
+    "obsnm": "화순군(동가리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400705",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "40074143",
+    "obsnm": "화순군(맹리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330101",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40074145",
+    "obsnm": "보성교",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400702",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40074146",
+    "obsnm": "죽동교",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400702",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40074147",
+    "obsnm": "광곡교",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400702",
+    "mngorg": "한국수력원자력"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40084010",
+    "obsnm": "곡성군(태안교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400802",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40084020",
+    "obsnm": "곡성군(석곡톨게이트)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400801",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40094050",
+    "obsnm": "하동군(묵계리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400908",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40094060",
+    "obsnm": "구례군(구례교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400902",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40094070",
+    "obsnm": "구례군(문수리경로당)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400904",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40094080",
+    "obsnm": "하동군(쌍계초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400906",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40094090",
+    "obsnm": "하동군(읍내리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400911",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40094100",
+    "obsnm": "하동군(횡천초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400909",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40094110",
+    "obsnm": "곡성군(예성교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400902",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40094120",
+    "obsnm": "광양시(남도대교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400907",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40094140",
+    "obsnm": "광양시(다압취수장)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400907",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40094150",
+    "obsnm": "순천시(괴목리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400901",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40094160",
+    "obsnm": "구례군(서시교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400903",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강",
+    "obscd": "40094170",
+    "obsnm": "구례군(문수리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "400904",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강남해",
+    "obscd": "41011258",
+    "obsnm": "보성군",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "410106",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "섬진강남해",
+    "obscd": "41011259",
+    "obsnm": "강진군",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "410101",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "섬진강남해",
+    "obscd": "41021170",
+    "obsnm": "완도",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "410201",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "섬진강남해",
+    "obscd": "41041174",
+    "obsnm": "순천",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "410401",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "섬진강남해",
+    "obscd": "41041262",
+    "obsnm": "고흥",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "410409",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "섬진강남해",
+    "obscd": "41044020",
+    "obsnm": "순천시(주암조절지댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "410402",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강남해",
+    "obscd": "41044030",
+    "obsnm": "순천시(죽학리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "410401",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강남해",
+    "obscd": "41044040",
+    "obsnm": "순천국토관리사무소",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "410403",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "섬진강남해",
+    "obscd": "41051168",
+    "obsnm": "여수",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "410506",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "섬진강남해",
+    "obscd": "41051266",
+    "obsnm": "광양시",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "410504",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "섬진강남해",
+    "obscd": "41054030",
+    "obsnm": "광양시(수어댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "410503",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "섬진강남해",
+    "obscd": "41054050",
+    "obsnm": "광양시(어치리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "410502",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50011156",
+    "obsnm": "광주",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "500107",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50014020",
+    "obsnm": "광주광역시(대성초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500107",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50014030",
+    "obsnm": "담양군(광주댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500104",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50014040",
+    "obsnm": "광주광역시(무등산2중계소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500107",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50014050",
+    "obsnm": "담양군(담양댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50014060",
+    "obsnm": "담양군(삼지교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50014070",
+    "obsnm": "담양군(담양홍수조절지)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500103",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50024010",
+    "obsnm": "장성",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "500202",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50024020",
+    "obsnm": "장성군(백암저수지)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500202",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50024030",
+    "obsnm": "장성군(장성댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500202",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "만경ㆍ동진",
+    "obscd": "50024040",
+    "obsnm": "장성군(월평리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "330101",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50024050",
+    "obsnm": "장성군(수산리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500203",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50024051",
+    "obsnm": "장성군(평림댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500203",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50034030",
+    "obsnm": "나주시(나주댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500304",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50034040",
+    "obsnm": "화순군(신성교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500306",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50034050",
+    "obsnm": "광주광역시(양과동)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500307",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50034060",
+    "obsnm": "화순군(동면초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500303",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50034070",
+    "obsnm": "화순군(청풍초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500301",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50034080",
+    "obsnm": "화순군(화순홍수조절지)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500301",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50044010",
+    "obsnm": "영산포",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "500402",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50044020",
+    "obsnm": "도암",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "500402",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50044030",
+    "obsnm": "광주광역시(동곡초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500401",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50044040",
+    "obsnm": "나주시(봉황초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500403",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50054010",
+    "obsnm": "장성군(삼서면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500501",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50054020",
+    "obsnm": "함평군(나산교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500502",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50064020",
+    "obsnm": "함평군(기산초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500601",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50074010",
+    "obsnm": "영암군(도포중교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500702",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50074020",
+    "obsnm": "영암군(장천초교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500701",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강",
+    "obscd": "50084010",
+    "obsnm": "하구언(내)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "500802",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "탐진강",
+    "obscd": "51011260",
+    "obsnm": "장흥",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "510102",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "탐진강",
+    "obscd": "51014020",
+    "obsnm": "강진군(병영면사무소)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "510103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "탐진강",
+    "obscd": "51014030",
+    "obsnm": "장흥군(조양리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "510101",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "탐진강",
+    "obscd": "51014040",
+    "obsnm": "영암군(한대리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "510101",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "탐진강",
+    "obscd": "51014050",
+    "obsnm": "장흥군(운월리)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "510101",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "탐진강",
+    "obscd": "51014060",
+    "obsnm": "장흥군(장흥댐)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "510102",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "탐진강",
+    "obscd": "51014070",
+    "obsnm": "탐진댐",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "510102",
+    "mngorg": "한국수자원공사"
+  },
+  {
+    "bbsnnm": "탐진강",
+    "obscd": "51014080",
+    "obsnm": "강진군(작천중교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "510103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "탐진강",
+    "obscd": "51014090",
+    "obsnm": "강진군(석교교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "510104",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "탐진강",
+    "obscd": "51014100",
+    "obsnm": "장흥군(별천교)",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "510102",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "탐진강",
+    "obscd": "51014150",
+    "obsnm": "병영",
+    "clsyn": "운영",
+    "obsknd": "T/M",
+    "sbsncd": "510103",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강남해",
+    "obscd": "52011175",
+    "obsnm": "진도(첨찰산)",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "520103",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "영산강남해",
+    "obscd": "52011268",
+    "obsnm": "진도군",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "520102",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "영산강남해",
+    "obscd": "52021261",
+    "obsnm": "해남",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "520205",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "영산강서해",
+    "obscd": "53011251",
+    "obsnm": "고창군",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "530103",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "영산강서해",
+    "obscd": "53021165",
+    "obsnm": "목포",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "530209",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "영산강서해",
+    "obscd": "53021172",
+    "obsnm": "고창",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "530203",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "영산강서해",
+    "obscd": "53021252",
+    "obsnm": "영광군",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "530203",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "영산강서해",
+    "obscd": "53024010",
+    "obsnm": "목포",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "530209",
+    "mngorg": "환경부"
+  },
+  {
+    "bbsnnm": "영산강서해",
+    "obscd": "53031169",
+    "obsnm": "흑산도",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "530301",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "제주도",
+    "obscd": "60011185",
+    "obsnm": "고산",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "600101",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "제주도",
+    "obscd": "60021184",
+    "obsnm": "제주",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "600203",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "제주도",
+    "obscd": "60031189",
+    "obsnm": "서귀포",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "600303",
+    "mngorg": "기상청"
+  },
+  {
+    "bbsnnm": "제주도",
+    "obscd": "60041188",
+    "obsnm": "성산",
+    "clsyn": "운영",
+    "obsknd": "보통",
+    "sbsncd": "600403",
+    "mngorg": "기상청"
+  }
+]

@@ -1,0 +1,19 @@
+<svg width="40" height="85" viewBox="0 0 40 85" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 18V20C24 20.5304 23.7893 21.0391 23.4142 21.4142C23.0391 21.7893 22.5304 22 22 22H14C13.4696 22 12.9609 21.7893 12.5858 21.4142C12.2107 21.0391 12 20.5304 12 20V12C12 11.4696 12.2107 10.9609 12.5858 10.5858C12.9609 10.2107 13.4696 10 14 10H16V8C16 7.46957 16.2107 6.96086 16.5858 6.58579C16.9609 6.21071 17.4696 6 18 6H26C26.5304 6 27.0391 6.21071 27.4142 6.58579C27.7893 6.96086 28 7.46957 28 8V16C28 16.5304 27.7893 17.0391 27.4142 17.4142C27.0391 17.7893 26.5304 18 26 18H24Z" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 10H16V12" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 16V18H18" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 10H24V12" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 16V18H22" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 84C30.4934 84 39 75.4934 39 65C39 54.5066 30.4934 46 20 46C9.50659 46 1 54.5066 1 65C1 75.4934 9.50659 84 20 84Z" fill="url(#paint0_radial_3_361)"/>
+<path d="M24 69V71C24 71.5304 23.7893 72.0391 23.4142 72.4142C23.0391 72.7893 22.5304 73 22 73H14C13.4696 73 12.9609 72.7893 12.5858 72.4142C12.2107 72.0391 12 71.5304 12 71V63C12 62.4696 12.2107 61.9609 12.5858 61.5858C12.9609 61.2107 13.4696 61 14 61H16V59C16 58.4696 16.2107 57.9609 16.5858 57.5858C16.9609 57.2107 17.4696 57 18 57H26C26.5304 57 27.0391 57.2107 27.4142 57.5858C27.7893 57.9609 28 58.4696 28 59V67C28 67.5304 27.7893 68.0391 27.4142 68.4142C27.0391 68.7893 26.5304 69 26 69H24Z" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 61H16V63" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 67V69H18" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 61H24V63" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 67V69H22" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<radialGradient id="paint0_radial_3_361" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 65) rotate(90) scale(19)">
+<stop stop-color="#58EEFF"/>
+<stop offset="1" stop-color="#248DEB"/>
+</radialGradient>
+</defs>
+</svg>

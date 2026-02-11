@@ -1,0 +1,6 @@
+db : 
+  host : 192.168.0.111
+  port : 5435
+  db_name : MLOps
+  user : magpie
+  passwd : Magpie12#$

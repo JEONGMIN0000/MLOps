@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pandas
+psycopg2-binary==2.9.9
+requests
+tensorflow==2.13.0
+xmltodict
+scipy
+numpy
+typing_extensions
+joblib
+scikit-learn
+openpyxl
+pyYAML

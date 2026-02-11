@@ -1,0 +1,104 @@
+########################################
+# OS / Editor
+########################################
+.DS_Store
+Thumbs.db
+
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.iml
+
+########################################
+# Logs
+########################################
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+########################################
+# Node / Vue (Vite / Vue CLI 공통)
+########################################
+node_modules/
+dist/
+build/
+.cache/
+.vite/
+.vite-ssr/
+.nuxt/
+.output/
+.svelte-kit/
+coverage/
+
+# Vue CLI
+.DS_Store
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml.bak
+
+# Env files (보통 커밋 금지)
+.env
+.env.*
+!.env.example
+
+########################################
+# Python
+########################################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+########################################
+# Data / Secrets (상황에 맞게 조정)
+########################################
+*.sqlite3
+*.db
+*.pkl
+*.joblib
+*.h5
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+*/tmp
+*/tmps
+*/temp
+
+# projects 아래 전부 무시
+SERVER/projects/**
+
+# 하지만 example_project는 예외로 포함
+!SERVER/projects/example_project/
+!SERVER/projects/example_project/**

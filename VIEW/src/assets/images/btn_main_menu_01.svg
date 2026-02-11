@@ -1,0 +1,25 @@
+<svg width="40" height="85" viewBox="0 0 40 85" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_3_356" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="8" y="2" width="24" height="24">
+<path d="M32 2H8V26H32V2Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_3_356)">
+<path d="M18 20C22.4183 20 26 16.4183 26 12C26 7.58172 22.4183 4 18 4C13.5817 4 10 7.58172 10 12C10 16.4183 13.5817 20 18 20Z" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 23L24 18" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 10.5C14.5 9.33336 16.2 7.19975 19 7.99975" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M20 84C30.4934 84 39 75.4934 39 65C39 54.5066 30.4934 46 20 46C9.50659 46 1 54.5066 1 65C1 75.4934 9.50659 84 20 84Z" fill="url(#paint0_radial_3_356)"/>
+<mask id="mask1_3_356" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="8" y="53" width="24" height="24">
+<path d="M32 53H8V77H32V53Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_3_356)">
+<path d="M18 71C22.4183 71 26 67.4183 26 63C26 58.5817 22.4183 55 18 55C13.5817 55 10 58.5817 10 63C10 67.4183 13.5817 71 18 71Z" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 74L24 69" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 61.5C14.5 60.3334 16.2 58.1997 19 58.9997" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_3_356" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 65) rotate(90) scale(19)">
+<stop stop-color="#58EEFF"/>
+<stop offset="1" stop-color="#248DEB"/>
+</radialGradient>
+</defs>
+</svg>

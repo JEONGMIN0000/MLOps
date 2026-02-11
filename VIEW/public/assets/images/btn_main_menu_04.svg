@@ -1,0 +1,25 @@
+<svg width="40" height="85" viewBox="0 0 40 85" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_3_359" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="8" y="2" width="24" height="24">
+<path d="M32 2H8V26H32V2Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_3_359)">
+<path d="M18.875 17.9763C16.0722 17.2458 14 14.6643 14 11.5923C14 7.95071 16.9094 5 20.5 5C24.0906 5 27 7.95071 27 11.5923C27 14.6986 24.881 17.3039 22.0314 18" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 10.6754C23.5 9.50878 21.8 7.37516 19 8.17516" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 20.5C18 21.8807 19.1193 23 20.5 23C21.8807 23 23 21.8807 23 20.5V18H18V20.5Z" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M20 84C30.4934 84 39 75.4934 39 65C39 54.5066 30.4934 46 20 46C9.50659 46 1 54.5066 1 65C1 75.4934 9.50659 84 20 84Z" fill="url(#paint0_radial_3_359)"/>
+<mask id="mask1_3_359" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="8" y="53" width="24" height="24">
+<path d="M32 53H8V77H32V53Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_3_359)">
+<path d="M18.875 68.9763C16.0722 68.2458 14 65.6643 14 62.5923C14 58.9507 16.9094 56 20.5 56C24.0906 56 27 58.9507 27 62.5923C27 65.6986 24.881 68.3039 22.0314 69" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 61.6754C23.5 60.5088 21.8 58.3752 19 59.1752" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 71.5C18 72.8807 19.1193 74 20.5 74C21.8807 74 23 72.8807 23 71.5V69H18V71.5Z" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_3_359" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 65) rotate(90) scale(19)">
+<stop stop-color="#58EEFF"/>
+<stop offset="1" stop-color="#248DEB"/>
+</radialGradient>
+</defs>
+</svg>

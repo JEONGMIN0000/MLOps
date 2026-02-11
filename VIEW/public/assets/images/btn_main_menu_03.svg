@@ -1,0 +1,37 @@
+<svg width="40" height="85" viewBox="0 0 40 85" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_3_358" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="8" y="2" width="24" height="24">
+<path d="M32 2H8V26H32V2Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_3_358)">
+<path d="M19.5043 5L27.0087 10.1171L19.5043 15.2309L12 10.1171L19.5043 5Z" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.5043 23.996L12 18.8788V10.1171L19.5043 15.2309V23.996Z" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.5044 23.996L27.0087 18.8788V10.1171L19.5044 15.2309V23.996Z" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.5044 5.49805V13.498" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3.6 3.6"/>
+<path d="M19.5042 14.8961V15.2308L19.2068 15.3747" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.8784 16.0206L12.9614 18.4135" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3.6 3.6"/>
+<path d="M19.5044 15.2305L19.8018 15.3744" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.1301 16.0203L26.0471 18.4132" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3.6 3.6"/>
+<path d="M26.7114 18.7345L27.0088 18.8784" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M20 84C30.4934 84 39 75.4934 39 65C39 54.5066 30.4934 46 20 46C9.50659 46 1 54.5066 1 65C1 75.4934 9.50659 84 20 84Z" fill="url(#paint0_radial_3_358)"/>
+<mask id="mask1_3_358" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="8" y="53" width="24" height="24">
+<path d="M32 53H8V77H32V53Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_3_358)">
+<path d="M19.5043 56L27.0087 61.1171L19.5043 66.2309L12 61.1171L19.5043 56Z" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.5043 74.996L12 69.8788V61.1171L19.5043 66.2309V74.996Z" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.5044 74.996L27.0087 69.8788V61.1171L19.5044 66.2309V74.996Z" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.5044 56.498V64.498" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.5042 65.8961V66.2308L19.2068 66.3747" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.8784 67.0206L12.9614 69.4135" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.5044 66.2305L19.8018 66.3744" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.1301 67.0203L26.0471 69.4132" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.7114 69.7345L27.0088 69.8784" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_3_358" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 65) rotate(90) scale(19)">
+<stop stop-color="#58EEFF"/>
+<stop offset="1" stop-color="#248DEB"/>
+</radialGradient>
+</defs>
+</svg>

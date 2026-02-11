@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="20px" height="20px" viewBox="0 0 40 40" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path d="M40 0L40 0L40 40L0 40L0 0L40 0Z" id="path_1" />
+    <clipPath id="clip_1">
+      <use xlink:href="#path_1" clip-rule="evenodd" fill-rule="evenodd" />
+    </clipPath>
+  </defs>
+  <g id="File">
+    <path d="M40 0L40 0L40 40L0 40L0 0L40 0Z" id="File" fill="none" stroke="none" />
+    <path d="M6.5 37.5L6.5 2.5L24.793 2.5L33.5 11.207L33.5 37.5L6.5 37.5Z" id="Shape" fill="#FFFFFF" stroke="none" clip-path="url(#clip_1)" />
+    <path d="M6.5 37.5L6.5 2.5L24.793 2.5L33.5 11.207L33.5 37.5L6.5 37.5Z" id="Shape" fill="#FFFFFF" stroke="none" clip-path="url(#clip_1)" />
+    <path d="M24.586 3L33 11.414L33 37L7 37L7 3L24.586 3M25 2L6 2L6 38L34 38L34 11L25 2L25 2L25 2Z" id="Shape" fill="#292828" fill-rule="evenodd" stroke="none" clip-path="url(#clip_1)" />
+    <path d="M24.586 3L33 11.414L33 37L7 37L7 3L24.586 3M25 2L6 2L6 38L34 38L34 11L25 2L25 2L25 2Z" id="Shape" fill="#292828" fill-rule="evenodd" stroke="none" clip-path="url(#clip_1)" />
+    <g id="Group" transform="translate(24 2)" clip-path="url(#clip_1)">
+      <path d="M0.5 9.5L0.5 0.5L0.792999 0.5L9.5 9.207L9.5 9.5L0.5 9.5Z" id="Shape" fill="#FFFFFF" stroke="none" />
+      <path d="M1 1.414L8.586 9L1 9L1 1.414M1 0L0 0L0 10L10 10L10 9L1 0L1 0L1 0Z" id="Shape" fill="#292828" fill-rule="evenodd" stroke="none" />
+    </g>
+    <g id="Group" transform="translate(24 2)" clip-path="url(#clip_1)">
+      <path d="M0.5 9.5L0.5 0.5L0.792999 0.5L9.5 9.207L9.5 9.5L0.5 9.5Z" id="Shape" fill="#FFFFFF" stroke="none" />
+      <path d="M1 1.414L8.586 9L1 9L1 1.414M1 0L0 0L0 10L10 10L10 9L1 0L1 0L1 0Z" id="Shape" fill="#292828" fill-rule="evenodd" stroke="none" />
+    </g>
+  </g>
+</svg>

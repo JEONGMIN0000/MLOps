@@ -1,0 +1,35 @@
+<svg width="40" height="85" viewBox="0 0 40 85" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_3_360" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="8" y="2" width="24" height="24">
+<path d="M32 2H8V26H32V2Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_3_360)">
+<path d="M28 6H22V22H28V6Z" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 9H28" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 12H28" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 20C25.5523 20 26 19.5523 26 19C26 18.4477 25.5523 18 25 18C24.4477 18 24 18.4477 24 19C24 19.5523 24.4477 20 25 20Z" fill="white"/>
+<path d="M18 6H12V22H18V6Z" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13 9H17" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13 12H17" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 20C15.5523 20 16 19.5523 16 19C16 18.4477 15.5523 18 15 18C14.4477 18 14 18.4477 14 19C14 19.5523 14.4477 20 15 20Z" fill="white"/>
+</g>
+<path d="M20 84C30.4934 84 39 75.4934 39 65C39 54.5066 30.4934 46 20 46C9.50659 46 1 54.5066 1 65C1 75.4934 9.50659 84 20 84Z" fill="url(#paint0_radial_3_360)"/>
+<mask id="mask1_3_360" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="8" y="53" width="24" height="24">
+<path d="M32 53H8V77H32V53Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_3_360)">
+<path d="M28 57H22V73H28V57Z" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 60H28" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 63H28" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 71C25.5523 71 26 70.5523 26 70C26 69.4477 25.5523 69 25 69C24.4477 69 24 69.4477 24 70C24 70.5523 24.4477 71 25 71Z" fill="#0E1711"/>
+<path d="M18 57H12V73H18V57Z" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13 60H17" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13 63H17" stroke="#0E1711" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 71C15.5523 71 16 70.5523 16 70C16 69.4477 15.5523 69 15 69C14.4477 69 14 69.4477 14 70C14 70.5523 14.4477 71 15 71Z" fill="#0E1711"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_3_360" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 65) rotate(90) scale(19)">
+<stop stop-color="#58EEFF"/>
+<stop offset="1" stop-color="#248DEB"/>
+</radialGradient>
+</defs>
+</svg>
