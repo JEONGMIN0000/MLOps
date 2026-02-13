@@ -4,6 +4,8 @@ import router from "./router";
 import store from "./store";
 import HighChartVue from "highcharts-vue";
 import { loadFonts } from "./plugins/webfontloader";
+import VueDatePicker from "@vuepic/vue-datepicker";
+import '@vuepic/vue-datepicker/dist/main.css'
 
 // Vuetify
 import 'vuetify/styles'
@@ -34,5 +36,6 @@ createApp(App)
   .use(store)
   .use(vuetify)
   .use(HighChartVue)
+  .component("VueDatePicker", VueDatePicker)
   .use(VueCookies)
   .mount("#app");
