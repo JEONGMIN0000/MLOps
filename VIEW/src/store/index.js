@@ -18,16 +18,16 @@ export default createStore({
   actions: {},
   modules: {
     MapMLOps : MapMLOps,
-    MapModel : MapModel,
-    MapDataset : MapDataset,
-    MapOBS : MapOBS,
-    MapMetric : MapMetric,
+    // MapModel : MapModel,
+    // MapDataset : MapDataset,
+    // MapOBS : MapOBS,
+    // MapMetric : MapMetric,
 
     
-    MapCamera: MapCamera,
-    MapEntity: MapEntity,
-    MapMarker: MapMarker,
-    MapMeasure: MapMeasure,
-    MapViewer: MapViewer,
+    // MapCamera: MapCamera,
+    // MapEntity: MapEntity,
+    // MapMarker: MapMarker,
+    // MapMeasure: MapMeasure,
+    // MapViewer: MapViewer,
   },
 });
