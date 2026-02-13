@@ -38,7 +38,7 @@ class Databases():
     def execute(self,query,args=()):
         # 쿼리 실행 (다중행 조회, psycopg2.realdictrow 리턴)
         try:
-            self.cursor.execute(query)
+            self.cursor.execute(query, args)
             result = self.cursor.fetchall()
         except psycopg2.Error as e :
             result = ("read DB err", e)
@@ -48,7 +48,7 @@ class Databases():
     def executeSingleRow(self,query,args=()):
         # 쿼리 실행 (단일행 조회, python dict list 리턴)
         try:
-            self.cursor.execute(query)
+            self.cursor.execute(query, args)
             result = self.cursor.fetchone()
         except psycopg2.Error as e :
             result = ("read DB err", e)
@@ -58,12 +58,13 @@ class Databases():
     def searchToDF(self,query,args=()):    
         # 쿼리 실행 (다중행 조회, dataframe 리턴)    
         try:
-            self.cursor.execute(query)
+            self.cursor.execute(query, args)
             data = self.cursor.fetchall()
-            cols = []
-            for elt in self.cursor.description :
-                cols.append(elt[0])
-            result = pd.DataFrame(data=data, columns=cols)
+            result = pd.DataFrame(data)
+            # cols = []
+            # for elt in self.cursor.description :
+            #     cols.append(elt[0])
+            # result = pd.DataFrame(data=data, columns=cols)
         except Exception as e :
             result = ("read DB err", e)
         
