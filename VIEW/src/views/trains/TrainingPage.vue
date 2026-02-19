@@ -8,8 +8,8 @@
               <div class="box-item">
                 <div class="box-item-title">데이터셋 이름</div>
                 <div class="box-item-value">
-                  <span class="box-item-value-text">
-                    {{ datasetName }}
+                  <span class="" style="text-align: left; width: 100%">
+                    {{ dataset?.name }}
                   </span>
                 </div>
               </div>
@@ -146,7 +146,6 @@
           <div class="content-title">출력 컬럼</div>
           <div class="box-row">
             <div class="box-item">
-              <div class="box-item-title">출력 컬럼</div>
               <div class="box-item-value">
                 <span class="box-item-value-text">
                   {{ outputColumn.name }}
@@ -191,7 +190,7 @@
         <div class="content-row">
           <div class="box-item">
             <button class="footer-button" type="button" @click="startTraining">
-              {{ isRunning ? "학습 중단" : "학습 시작" }}
+              {{ curretTraining.isRunning ? "학습 중단" : "학습 시작" }}
             </button>
           </div>
         </div>
@@ -213,11 +212,11 @@
             <div class="training-log-list">
               <div
                 class="training-log-item"
-                v-for="log in trainLogList"
-                :key="log.id"
+                v-for="log in curretTraining?.log"
+                :key="log"
               >
                 <span class="training-log-item-text">
-                  {{ log.message }}
+                  {{ log }}
                 </span>
               </div>
             </div>
@@ -230,11 +229,11 @@
           <div class="box-row">
             <div class="box-item">
               <div class="box-item-title">R2 Score</div>
-              <div class="box-item-value">{{ trainResult?.r2 }}</div>
+              <div class="box-item-value">{{ curretTraining.result?.r2 }}</div>
             </div>
             <div class="box-item">
               <div class="box-item-title">MSE</div>
-              <div class="box-item-value">{{ trainResult?.mse }}</div>
+              <div class="box-item-value">{{ curretTraining.result?.mse }}</div>
             </div>
           </div>
           <div class="box-row">
@@ -242,7 +241,7 @@
               <div class="box-item-title">MAE</div>
               <div class="box-item-value">
                 <span class="box-item-value-text">
-                  {{ trainResult?.mse }}
+                  {{ curretTraining.result?.mse }}
                 </span>
               </div>
             </div>
@@ -250,7 +249,7 @@
               <div class="box-item-title">RMSE</div>
               <div class="box-item-value">
                 <span class="box-item-value-text">
-                  {{ trainResult?.rmse }}
+                  {{ curretTraining.result?.rmse }}
                 </span>
               </div>
             </div>
@@ -267,7 +266,33 @@
       </div>
       <div class="content-card">
         <div class="content-value">
-            <button class="footer-button" type="button" :disabled="!isCompleted" @click="checkTestResult">Test 결과 확인</button>
+          <button class="footer-button" type="button" @click="checkTestResult">
+            Test 결과 확인
+          </button>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal-overlay"
+      v-if="isTestResultModalOpen"
+      @click="closeTestResultModal"
+    >
+      <div class="modal-content" @click.stop>
+        <div class="modal-header">
+          <h2>Test 결과</h2>
+        </div>
+        <div class="modal-body">
+          <div v-if="!curretTraining?.testResults">
+            <div class="box-item">
+              <span>Test 결과가 없습니다.</span>
+            </div>
+          </div>
+          <div v-for="(testResult, index) in curretTraining?.testResults" :key="index">
+            <ModelSimulationGraph
+              :seriesData="testResult?.seriesData"
+              :metrics="testResult?.metrics"
+            />
+          </div>
         </div>
       </div>
     </div>
@@ -275,48 +300,32 @@
 </template>
 
 <script>
-import { getAxios, postAxios } from "@/assets/js/mlops";
+import { getAxios, postAxios } from "@/config/api";
+import ModelSimulationGraph from "@/components/ModelSimulationGraph.vue";
 export default {
   name: "TrainingPage",
+  components: {
+    ModelSimulationGraph,
+  },
   props: {
-    id: {
-      type: Number,
-      default: -1,
-    },
-    datasetName: {
-      type: String,
-      default: "",
+    dataset: {
+      type: Object,
+      default: () => ({}),
     },
   },
   data() {
     return {
-      inputColumns: [
+      defaultInputColumns: [
         { name: "대화교(세종시) 수위", type: "int" },
         { name: "궁내교(성남시) 수위", type: "float" },
         { name: "대곡교(서울시) 수위", type: "string" },
-        { name: "대화교(세종시) 온도", type: "int" },
-        { name: "궁내교(성남시) 온도", type: "float" },
-        { name: "대곡교(서울시) 온도", type: "string" },
       ],
-      outputColumn: { name: "", type: "" },
+      defaultOutputColumn: { name: "", type: "" },
       trainRatio: {
         train: 0,
         validation: 0,
         test: 0,
       },
-      trainLogList: [
-        {
-          id: 1,
-          message: "학습 시작",
-        },
-        {
-          id: 3,
-          message: "학습 완료",
-        },
-      ],
-      isRunning: false,
-      isCompleted: false,
-      intervalId: null,
       trainSettings: {
         epochs: 500,
         batchSize: 100,
@@ -328,46 +337,112 @@ export default {
         predictLength: 10,
         inputColumns: [],
       },
-      trainResult: {
-        r2: 0,
-        mse: 0,
-        mae: 0,
-        rmse: 0,
+      curretTraining: {
+        id: -1,
+        status: "idle",
+        log: [],
+        isRunning: false,
+        isCompleted: false,
+        metric: {
+          loss: [],
+          val_loss: [],
+          mae: [],
+          mse: [],
+          rmse: [],
+          r2: [],
+        },
+        result: {
+          r2: 0,
+          mse: 0,
+          mae: 0,  
+          rmse: 0,
+        },
+        testResults: [
+          {
+            id: -1,
+            metrics: {
+              r2: 0,
+              mse: 0,
+              mae: 0,
+              rmse: 0,
+            },
+            seriesData: {
+              time: [],
+              prediction: [],
+              actual: [],
+            },
+          },
+        ],
       },
+      isTestResultModalOpen: false,
     };
   },
+  computed: {
+    inputColumns() {
+      return this.dataset?.inputColumns?.length ? this.dataset.inputColumns : this.defaultInputColumns;
+    },
+    outputColumn() {
+      return this.dataset?.outputColumn?.name ? this.dataset.outputColumn : this.defaultOutputColumn;
+    },
+    trainStatus() {
+      if (this.curretTraining.isRunning) return "학습 중";
+      if (this.curretTraining.isCompleted) return "학습 완료";
+      return "대기";
+    },
+  },
   mounted() {
-    this.loadTraining();
   },
   beforeUnmount() {
-    this.saveTraining();
   },
   methods: {
     startTraining() {
-      if (this.isRunning) {
-        if(confirm("학습을 중단하시겠습니까?")) {
+      if (this.curretTraining.isRunning) {
+        if (confirm("학습을 중단하시겠습니까?")) {
           this.stopTraining();
         }
+        return;
       }
       postAxios("/trains/start", {
-        datasetId: this.id,
+        datasetId: this.dataset.id,
         trainSettings: this.trainSettings,
       })
-        .then((response) => {
-          console.log(response);
-          this.trainSettings.id = response.id;
-          this.isRunning = true;
-          this.isCompleted = false;
-          this.setTrainingRefreshInterval();
+        .then((data) => {
+          console.log(data);
+          if (data.code === "success") {
+            this.curretTraining.id = data.data.id;
+            this.curretTraining.isRunning = true;
+            this.curretTraining.isCompleted = false;
+            this.setTrainingRefreshInterval();
+          } else {
+            console.error("학습 시작 실패", data.data);
+            alert(`학습 시작 실패: ${data}`);
+          }
         })
         .catch((error) => {
-          console.error("학습 시작 실패", error);
+          alert(`오류로 인해 학습 시작 실패: ${error}`);
+        });
+    },
+    stopTraining() {
+      postAxios(`/trains/stop/${this.curretTraining.id}`)
+        .then((data) => {
+          console.log(data);
+          if (data.code === "success") {
+            this.curretTraining.isRunning = false;
+            this.curretTraining.isCompleted = false;
+            clearInterval(this.intervalId);
+            this.intervalId = null;
+          } else {
+            alert(`학습 중단 실패: ${data}`);
+          }
+        })
+        .catch((error) => {
+          alert(`오류로 인해 학습 중단 실패: ${error}`);
         });
     },
     resetTraining() {
-      this.trainLogList = [];
-      this.isRunning = false;
-      this.isCompleted = false;
+      this.curretTraining.log = [];
+      this.curretTraining.isRunning = false;
+      this.curretTraining.isCompleted = false;
       if (this.intervalId) {
         clearInterval(this.intervalId);
       }
@@ -378,7 +453,7 @@ export default {
         clearInterval(this.intervalId);
       }
       this.intervalId = setInterval(async () => {
-        if (this.isRunning) {
+        if (this.curretTraining.isRunning) {
           await this.refreshTraining();
         } else {
           clearInterval(this.intervalId);
@@ -387,43 +462,106 @@ export default {
     },
     async refreshTraining() {
       await this.getTrainLogList();
-      await this.getTrainStatus();
       await this.getTrainMetric();
+      await this.getTrainStatus();
+      this.saveTraining();
     },
-    // 학습 로그 조회
+    // 학습이 끝난 시점에서의 처리
+    trainEndHandler() {
+      this.curretTraining.isRunning = false;
+      this.curretTraining.isCompleted = true;
+      this.saveTraining();
+      clearInterval(this.intervalId);
+      this.intervalId = null;
+      this.getTestResults();
+    },
+    // 학습 로그 조회 (백엔드는 로그 파일 내용 그대로 반환. string / string[] / { id, message }[] 모두 허용)
     async getTrainLogList() {
-      const data = await getAxios(`/trains/log/${this.training.id}`);
-      this.trainLogList = data;
+      const data = await getAxios(`/trains/log/${this.curretTraining.id}`);
+      if (Array.isArray(data.data)) {
+        this.curretTraining.log = data.data;
+      } else if (typeof data.data === "string") {
+        this.curretTraining.log = data.data.split("\n").filter(Boolean);
+      } else {
+        this.curretTraining.log = [];
+      }
     },
     // 학습 상태 조회
     async getTrainStatus() {
-      const data = await getAxios(`/trains/status/${this.training.id}`);
-      this.training.status = data;
+      const data = await getAxios(`/trains/status/${this.curretTraining.id}`);
+      this.curretTraining.status = data;
+      if (data === "completed") {
+        this.trainEndHandler();
+      }
     },
     // 학습 메트릭 조회
     async getTrainMetric() {
-      const data = await getAxios(`/trains/metric/${this.training.id}`);
-      this.trainMetric = data;
+      const data = await getAxios(`/trains/metric/${this.curretTraining.id}`);
+      this.curretTraining.metric = data;
+    },
+    async getTestResults() {
+      const data = await getAxios(`/trains/test/${this.curretTraining.id}`)
+        .then((response) => {
+          if (response.code === "success") {
+            console.log(response.data);
+            return response.data;
+          } else {
+            console.error("Test 결과 조회 실패", response.data);
+            return [];
+          }
+        })
+        .catch((error) => {
+          console.error("Test 결과 조회 실패", error);
+          return [];
+        });
+      this.curretTraining.testResults = data.map((item, index) => ({
+        id: index,
+        metrics: item.metrics,
+        seriesData: item.seriesData,
+      }));
     },
     loadTraining() {
       const training = localStorage.getItem("training");
       if (training) {
         try {
-            this.training = JSON.parse(training);
+          this.curretTraining = JSON.parse(training);
         } catch (error) {
-            this.training = {
-                id: -1,
-                datasetId: -1,
-                isRunning: false,
-                isCompleted: false,
-                intervalId: null,
-                status: "idle",
-            };
+          this.curretTraining = {
+            id: -1,
+            datasetId: -1,
+            isRunning: false,
+            isCompleted: false,
+            intervalId: null,
+            status: "idle",
+            log: [],
+            metric: {
+              loss: [],
+              val_loss: [],
+              mae: [],
+              mse: [],
+              rmse: [],
+              r2: [],
+            },
+            result: {
+              r2: 0,
+              mse: 0,
+              mae: 0,
+              rmse: 0,
+            },
+            testResults: [],
+          };
         }
       }
     },
     saveTraining() {
-      localStorage.setItem("training", JSON.stringify(this.training));
+      localStorage.setItem("training", JSON.stringify(this.curretTraining));
+    },
+    checkTestResult() {
+      this.isTestResultModalOpen = true;
+      this.getTestResults();
+    },
+    closeTestResultModal() {
+      this.isTestResultModalOpen = false;
     },
   },
 };
@@ -547,14 +685,70 @@ export default {
   max-height: 300px;
 }
 
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+.modal-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+.modal-header h2 {
+  margin: 0;
+}
+.modal-header button {
+  padding: 5px 10px;
+  background-color: #3c54ac;
+  color: #fff;
+}
+.modal-header button:hover {
+  background-color: #2c3e8f;
+}
+.modal-header button:active {
+  background-color: #1c2e7f;
+}
+.modal-header button:focus {
+  outline: none;
+}
+.modal-header button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.modal-header button:disabled:hover {
+  background-color: #3c54ac;
+}
+
+.modal-body {
+  min-width: 300px;
+  min-height: 300px;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+  z-index: 1000;
+  max-height: 800px;
+  overflow-y: auto;
+}
+
 @media (max-width: 1200px) {
   .content-container {
     flex-direction: column;
-  }
-  .left-content {
-    max-width: 100%;
-  }
-  .right-content {
   }
 }
 </style>

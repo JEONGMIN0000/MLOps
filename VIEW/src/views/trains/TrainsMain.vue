@@ -12,7 +12,7 @@
               :key="ds.id"
               class="dataset-item"
               :class="{ active: selectedDatasetId === ds.id }"
-              @click="selectedDatasetId = ds.id"
+              @click="onSelectDataset(ds)"
             >
               {{ ds.name ?? `데이터셋 ${ds.id}` }}
             </li>
@@ -47,10 +47,30 @@
       </div>
       <div v-show="step === 'train'" class="main-container">
         학습수행
-        <TrainingPage />
+        <TrainingPage :dataset="currentDataset" />
       </div>
       <div v-show="step === 'validate'" class="main-container">
         검증
+        <div>
+          모의기준 일시
+          <input class="datetime-input" type="datetime-local" v-model="validationDate" />
+          <div>
+            <div>
+              <label>
+                <input type="radio" name="validationType" v-model="validationType" value="0">
+                <span>1회 예측 수행</span>
+              </label>
+              <label>
+                <input type="radio" name="validationType" v-model="validationType" value="1">
+                <span>1시간 뒤 시점 예측 결과 모으기</span>
+              </label>
+              <label>
+                <input type="radio" name="validationType" v-model="validationType" value="3">
+                <span>3시간 뒤 시점 예측 결과 모으기</span>
+              </label>
+            </div>
+          </div>
+        </div>
         <ModelSimulationGraph :seriesData="seriesData" :metrics="metrics" />
       </div>
 
@@ -67,7 +87,7 @@
   </div>
 </template>
 <script>
-import { getAxios, postAxios } from "@/assets/js/mlops";
+import { getAxios } from "@/config/api";
 import TrainingPage from "./TrainingPage.vue";
 import ModelSimulationGraph from "@/components/ModelSimulationGraph.vue";
 export default {
@@ -95,20 +115,32 @@ export default {
         validation: ["2022_003.csv", "2023_001.csv"],
         test: ["2024_001.csv"],
       },
+      selectedDatasetDetail: null,
       seriesData: { 
         time: Array.from({ length: 100 }, (_, i) => new Date(Date.now() + i * 1000).toISOString()),    
         prediction: Array.from({ length: 100 }, (_, i) => Math.random() * 100),
         actual: Array.from({ length: 100 }, (_, i) => Math.random() * 100),
       },
       metrics: { r2: 0.99, mse: 0.01, mae: 0.01, rmse: 0.1 },
+      validationType: 0,
+      validationDate: new Date(),
     };
   },
   watch: {},
   mounted() {
   },
   computed: {
+    currentDataset() {
+      const item = this.datasetList.find((ds) => ds.id === this.selectedDatasetId);
+      if (!item) return null;
+      return { ...item, ...this.selectedDatasetDetail };
+    },
   },
   methods: {
+    onSelectDataset(ds) {
+      this.selectedDatasetId = ds.id;
+      this.getDatasetDetails();
+    },
     prevStep() {
       switch (this.step) {
         case "train":
@@ -136,21 +168,45 @@ export default {
     // 데이터셋 리스트 조회
     async getDatasetList(){
       const data = await getAxios("/datasets/list");
-      this.datasetList = data;  
+      this.datasetList = data.data;  
     },
-    // 데이터셋 상세 조회
-    async getDatasetDetails(){
+    // 데이터셋 상세 조회 (obs_map, io 기준으로 inputColumns/outputColumn 변환)
+    async getDatasetDetails() {
+      console.log(this.selectedDatasetId);
+      if (this.selectedDatasetId == null || this.selectedDatasetId < 0) return;
       const data = await getAxios(`/datasets/details/${this.selectedDatasetId}`);
-        this.datasetSplitRatio = {
-          train: data.split.train * 100,
-          validation: data.split.validation * 100,
-          test: data.split.test * 100,
-        };
-        this.datasetSplitItems = {
-          train: data.dataset_files.train,
-          validation: data.dataset_files.validation,
-          test: data.dataset_files.test,
-        };
+      console.log(data);
+      const split = data.data.split || {};
+      const files = data.data.dataset_files || {};
+      this.datasetSplitRatio = {
+        train: Math.round(split.train * 100),
+        validation: Math.round(split.val * 100),
+        test: Math.round(split.test * 100),
+      };
+      console.log(this.datasetSplitRatio);
+      this.datasetSplitItems = {
+        train: files.train || [],
+        validation: files.validation || files.valid || [],
+        test: files.test || [],
+      };
+      console.log(this.datasetSplitItems);
+      const rfSet = new Set(data.data.obs?.rf || []);
+      const wlSet = new Set(data.data.obs?.wl || []);
+      const obsMap = data.data.obs_map || {};
+      const inputColumns = (data.data.io?.inputs || []).map((code) => ({
+        name: `${obsMap[code] || code} ${rfSet.has(code) ? "강우" : wlSet.has(code) ? "수위" : ""}`.trim(),
+        code,
+        type: "float",
+      }));
+      const targetCode = data.data.io?.targets?.[0];
+      const outputColumn = targetCode
+        ? { name: `${obsMap[targetCode] || targetCode} 수위`, code: targetCode, type: "float" }
+        : { name: "", code: "", type: "float" };
+      this.selectedDatasetDetail = {
+        ...data.data,
+        inputColumns,
+        outputColumn,
+      };
     },
   },
 };
@@ -269,6 +325,13 @@ export default {
   color: #fff;
   font-size: 1.2em;
   font-weight: 600;
+}
+.datetime-input {
+  width: 200px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1.2em;
 }
 </style>
 
