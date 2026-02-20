@@ -6,7 +6,7 @@ class config:
 
     # 기본 식별
     name: str = "성남시_탄천_궁내교_6h"
-    target: str = "gn"                          # gn / dg
+    target: str = "궁내교"                          # 궁내교 / 대곡교
     use_model: str = "MultiLSTM"
 
     # 시계열 설정
@@ -45,7 +45,7 @@ class config:
     proc_v_init: float = 1e-3
     meas_v_init: float = 1e-2
 
-    # 컬럼 설정
+    # 컬럼 설정 (기본값)
     x_cols: List[str] = field(default_factory=lambda: [
         'R_한국학중앙연구원', 'R_대장동', 'R_구미초교', 'R_대곡교',
         'R_성남북초교', 'R_남한산초교',
@@ -76,10 +76,10 @@ class config:
     #target에 따라 달라지는 설정
     def __post_init__(self):
         if self.y_cols is None:
-            self.y_cols = ["WL_대곡교"] if self.target == "dg" else ["WL_궁내교"]
+            self.y_cols = ["WL_대곡교"] if self.target == "대곡교" else ["WL_궁내교"]
 
         if self.smoothing_type is None:
-            self.smoothing_type = 2 if self.target == "dg" else 1
+            self.smoothing_type = 2 if self.target == "대곡교" else 1
 
         if not getattr(self, "forecast_length", None):
             self.forecast_length = int(self.predict_length)

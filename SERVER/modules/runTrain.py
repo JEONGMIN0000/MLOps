@@ -28,25 +28,21 @@ def filter_events_by_filename(events, file_list):
     wanted = {os.path.basename(x) for x in file_list}
     return [df for df in events if get_ev_filename(df) in wanted]
 
-def runTrain():
-    # 1) Config 구성
-    cfg = config(
-        name="gn_example_project",
-        target="gn",
-        seq_length=36,
-        predict_length=36,
-        epochs=200,
-        lr=0.0005,
-        loss="mean_absolute_error",
-        early_stop=10,
-        num_of_layer=18,
+def col_validate(events, cfg):
+    available = set()
+    for df in events:
+        available |= set(df.columns)
 
-        dataset_files={
-            "train": ["2014_001.csv", "2017_001.csv", "2018_001.csv", "2020_001.csv", "2022_001.csv", "2022_002.csv" ],
-            "valid": ["2022_003.csv", "2023_001.csv"],
-            "test": ["2024_001.csv"]
-        }
-    )
+    # 최소 안전선
+    for col in (cfg.x_cols + cfg.f_cols + cfg.y_cols):
+        if col not in available:
+            raise RuntimeError(f"Selected column not found in dataset: {col}")
+
+    if len(cfg.y_cols) == 0:
+        raise RuntimeError("y_cols must not be empty.")
+
+
+def runTrain(cfg):
 
     set_seed(cfg.seed, cfg.deterministic)
 
@@ -63,7 +59,12 @@ def runTrain():
     DATA_PATH = os.path.join( BASE_DIR, "projects", "example_project", "datasets", "*.csv" )
 
     raw = load_data(DATA_PATH)
+
+    # COL_ORDER 기준 정제 
     events = clean_reform(raw)
+
+    # 최소 검증
+    col_validate(events, cfg)
 
     # 4) train/valid/test 이벤트 분할
     # 파일명 기반 분할
@@ -143,8 +144,32 @@ def runTrain():
 
     save_json(os.path.join(run_dir, "run_summary.json"), summary)
     print('[ Summary is finished. ] ') 
+    return summary
 
 
 # Main 실행
 if __name__ == "__main__":
-    runTrain()
+
+    #테스트용
+    cfg = config(
+        name="gn_example_project",
+        target="궁내교",
+        seq_length=36,
+        predict_length=36,
+        epochs=200,
+        lr=0.0005,
+        loss="mean_absolute_error",
+        early_stop=10,
+        num_of_layer=18,
+        dataset_files={
+            "train": ["2014_001.csv", "2017_001.csv", "2018_001.csv", "2020_001.csv", "2022_001.csv", "2022_002.csv"],
+            "valid": ["2022_003.csv", "2023_001.csv"],
+            "test":  ["2024_001.csv"]
+        },
+        x_cols=["R_대곡교", "R_구미초교", "WL_궁내교", "WL_대곡교"],
+        f_cols=["R_대곡교", "R_구미초교", "R_대곡교_Ti"],
+        y_cols=["WL_궁내교"],
+    )
+
+    # 학습수행
+    runTrain(cfg)
