@@ -1,0 +1,194 @@
+{
+  "run_dir": "D:\\AI\\MLops\\SERVER\\projects\\example_project\\logs\\gn_example_project\\20260220_160344",
+  "saved": {
+    "weights_path": "D:\\AI\\MLops\\SERVER\\projects\\example_project\\logs\\gn_example_project\\20260220_160344\\model_gn.weights.h5",
+    "scaler_path": "D:\\AI\\MLops\\SERVER\\projects\\example_project\\logs\\gn_example_project\\20260220_160344\\scaler_gn.pkl"
+  },
+  "config": {
+    "name": "gn_example_project",
+    "target": "gn",
+    "use_model": "MultiLSTM",
+    "seq_length": 36,
+    "predict_length": 36,
+    "lead_time": 0,
+    "forecast_length": 36,
+    "model_fc_step": 72,
+    "epochs": 200,
+    "batch": 64,
+    "lr": 0.0005,
+    "loss": "mean_absolute_error",
+    "use_early_stop": true,
+    "early_stop": 10,
+    "use_sample_weight": false,
+    "use_checkpoint": true,
+    "checkpoint_monitor": "val_loss",
+    "use_tensorboard": false,
+    "use_print_weights": false,
+    "print_every": 1,
+    "seed": 42,
+    "deterministic": false,
+    "num_of_cells": [
+      64,
+      64
+    ],
+    "num_of_layer": 18,
+    "smoothing_type": 1,
+    "moving_avg_win_size": 4,
+    "feedback_win_size": 1,
+    "proc_v_init": 0.001,
+    "meas_v_init": 0.01,
+    "x_cols": [
+      "R_한국학중앙연구원",
+      "R_대장동",
+      "R_구미초교",
+      "R_대곡교",
+      "R_성남북초교",
+      "R_남한산초교",
+      "R_궁내교_Ti",
+      "R_대곡교_Ti",
+      "WL_궁내교",
+      "WL_대곡교"
+    ],
+    "f_cols": [
+      "R_한국학중앙연구원",
+      "R_대장동",
+      "R_구미초교",
+      "R_대곡교",
+      "R_성남북초교",
+      "R_남한산초교",
+      "R_궁내교_Ti",
+      "R_대곡교_Ti"
+    ],
+    "y_cols": [
+      "WL_궁내교"
+    ],
+    "dataset_files": {
+      "train": [
+        "2014_001.csv",
+        "2017_001.csv",
+        "2018_001.csv",
+        "2020_001.csv",
+        "2022_001.csv",
+        "2022_002.csv"
+      ],
+      "valid": [
+        "2022_003.csv",
+        "2023_001.csv"
+      ],
+      "test": [
+        "2024_001.csv"
+      ]
+    },
+    "save_model": true,
+    "save_predict": true,
+    "save_result": true
+  },
+  "split_info": {
+    "dataset_files": {
+      "train": [
+        "2014_001.csv",
+        "2017_001.csv",
+        "2018_001.csv",
+        "2020_001.csv",
+        "2022_001.csv",
+        "2022_002.csv"
+      ],
+      "valid": [
+        "2022_003.csv",
+        "2023_001.csv"
+      ],
+      "test": [
+        "2024_001.csv"
+      ]
+    },
+    "train_ranges": [
+      {
+        "start": "2014-08-20 10:50",
+        "end": "2014-08-22 12:20"
+      },
+      {
+        "start": "2017-07-15 04:50",
+        "end": "2017-07-17 07:00"
+      },
+      {
+        "start": "2018-08-28 12:40",
+        "end": "2018-08-29 04:00"
+      },
+      {
+        "start": "2020-08-05 05:50",
+        "end": "2020-08-09 09:00"
+      },
+      {
+        "start": "2022-06-23 12:50",
+        "end": "2022-06-24 05:20"
+      },
+      {
+        "start": "2022-06-29 08:20",
+        "end": "2022-07-02 02:30"
+      }
+    ],
+    "valid_ranges": [
+      {
+        "start": "2022-08-07 21:10",
+        "end": "2022-08-11 07:30"
+      },
+      {
+        "start": "2023-07-13 05:00",
+        "end": "2023-07-15 06:40"
+      }
+    ],
+    "test_ranges": [
+      {
+        "start": "2024-07-17 23:50",
+        "end": "2024-07-18 15:40"
+      }
+    ]
+  },
+  "train_info": {
+    "train_sdate": "20260220_160357",
+    "train_edate": "20260220_164920",
+    "best_epoch": 27,
+    "final_loss": 0.003022520337253809,
+    "final_val_loss": 0.025487955659627914
+  },
+  "eval": {
+    "train": {
+      "loss": 0.003763702465221286,
+      "MAE": 0.010161995887756348,
+      "MAPE": 0.054042793810367584,
+      "RMSE": 0.015096803195774555,
+      "R2": 0.9925866691722532,
+      "CR2": 0.9934971130294652,
+      "QER": 9.62924418623711
+    },
+    "valid": {
+      "loss": 0.022498657926917076,
+      "MAE": 0.06074638292193413,
+      "MAPE": 0.17992724478244781,
+      "RMSE": 0.09694849699735641,
+      "R2": 0.8367495465662844,
+      "CR2": 0.8575941812856652,
+      "QER": 91.6745750992574
+    },
+    "test": {
+      "loss": 0.013914626091718674,
+      "MAE": 0.03756948560476303,
+      "MAPE": 0.0838269367814064,
+      "RMSE": 0.04638320580124855,
+      "R2": 0.5762506401002992,
+      "CR2": 0.7924113897295263,
+      "QER": 17.047855319350404
+    }
+  },
+  "summary_row": {
+    "name": "gn_example_project",
+    "target": "gn",
+    "best_epoch": 27,
+    "train_loss": 0.003763702465221286,
+    "valid_loss": 0.022498657926917076,
+    "test_loss": 0.013914626091718674,
+    "train_r2": 0.9925866691722532,
+    "valid_r2": 0.8367495465662844,
+    "test_r2": 0.5762506401002992
+  }
+}
