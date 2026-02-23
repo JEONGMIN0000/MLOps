@@ -5,8 +5,9 @@ from datetime import datetime
 import tensorflow as tf
 # from tensorflow.keras.callbacks import EarlyStopping
 EarlyStopping = tf.keras.callbacks.EarlyStopping
-from sklearn.metrics import mean_squared_error, mean_absolute_error, mean_absolute_percentage_error, r2_score
 from scipy.stats import pearsonr
+from sklearn.metrics import mean_squared_error, mean_absolute_error, mean_absolute_percentage_error, r2_score
+from metrics import calc_metrics
 
 def _rmse(real, pred):
     return float(np.sqrt(mean_squared_error(real, pred)))
@@ -31,31 +32,17 @@ def _qer(real, pred):
 
 def process_metric(v_real, v_pred):
     # v_real, v_pred: (N, C) shape, already inverse-scaled
-    mae = _mae(v_real, v_pred)
-    mape = _mape(v_real, v_pred)
-    rmse = _rmse(v_real, v_pred)
-    r2 = float(r2_score(v_real, v_pred))
-
-    # pearsonr는 상수열이면 에러/NaN이 날 수 있어서 보호
-    real_1d = v_real.reshape(-1)
-    pred_1d = v_pred.reshape(-1)
-    if np.std(real_1d) == 0 or np.std(pred_1d) == 0:
-        r = float("nan")
-    else:
-        r, _ = pearsonr(real_1d, pred_1d)
-        r = float(r)
-    cr2 = float(r * r) if np.isfinite(r) else float("nan")
-
-    qer = _qer(v_real, v_pred)
+    m = calc_metrics(v_real, v_pred)
 
     return {
-        "MAE": mae,
-        "MAPE": mape,
-        "RMSE": rmse,
-        "R2": r2,
-        "CR2": cr2,
-        "QER": qer,
+        "MAE": float(m["mae"]),
+        "MAPE": float(m["mape"]),
+        "RMSE": float(m["rmse"]),
+        "R2": float(m["r2"]),
+        "CR2": float(m["cr2"]),
+        "QER": float(m["qer"]),
     }
+
 
 def make_sample_weight(trainY, threshold: float, weight: float, min_cnt: int = 0):
     original_shape = trainY.shape

@@ -37,44 +37,35 @@ def make_sequence_data(df_list: List[pd.DataFrame],
 
     dataX, dataF, dataY, dataI = [], [], [], []
 
+    base = seq_length + lead_time
+
     for event_idx, df in enumerate(df_list):
         n = len(df)
 
-        # F는 forecast_length 만큼 필요, Y는 predict_length 만큼 필요
+        # F는 forecast_length 만큼, Y는 predict_length 만큼 필요
         max_i = n - seq_length - lead_time - max(forecast_length, predict_length) + 1
         if max_i <= 0:
             continue
 
-        base = seq_length + lead_time
+        for i in range(max_i):
+            x = df.iloc[i:i + seq_length][x_cols].to_numpy(dtype=np.float32)
 
-        for event_idx, df in enumerate(df_list):
-            n = len(df)
+            f_start = i + base
+            f_end = f_start + forecast_length
+            y_start = i + base
+            y_end = y_start + predict_length
 
-            max_i = n - seq_length - lead_time - max(forecast_length, predict_length) + 1
-            if max_i <= 0:
+            f = df.iloc[f_start:f_end][f_cols].to_numpy(dtype=np.float32)
+            y = df.iloc[y_start:y_end][y_cols].to_numpy(dtype=np.float32)
+
+            # 데이터 부족 방어
+            if f.shape[0] != forecast_length or y.shape[0] != predict_length:
                 continue
 
-            base = seq_length + lead_time
-
-            for i in range(max_i):
-                x = df.iloc[i:i+seq_length][x_cols].to_numpy(dtype=np.float32)
-
-                f_start = i + base
-                f_end   = f_start + forecast_length
-                y_start = i + base
-                y_end   = y_start + predict_length
-
-                f = df.iloc[f_start:f_end][f_cols].to_numpy(dtype=np.float32)
-                y = df.iloc[y_start:y_end][y_cols].to_numpy(dtype=np.float32)
-
-                # 혹시 데이터 부족으로 길이 안 맞으면 스킵
-                if f.shape[0] != forecast_length or y.shape[0] != predict_length:
-                    continue
-
-                dataX.append(x)
-                dataF.append(f)
-                dataY.append(y)
-                dataI.append(event_idx)
+            dataX.append(x)
+            dataF.append(f)
+            dataY.append(y)
+            dataI.append(event_idx)
 
     return (
         np.asarray(dataX, dtype=np.float32),
