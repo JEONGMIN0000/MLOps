@@ -4,7 +4,8 @@ import pandas as pd
 import json
 from pydantic import BaseModel
 from pathlib import Path
-import shutil
+import uuid, json, shutil
+import pandas as pd
 
 import modules.querys as query_module
 from modules.databases import Databases
@@ -37,8 +38,8 @@ def view_table(
     size: int = Query(2000, ge=1, le=5000),
     # 옵션
     dropna: bool = Query(True),
-    include_ti: bool = Query(True),
-    include_q: bool = Query(True),
+    # include_ti: bool = Query(True),
+    # include_q: bool = Query(True),
     # 선택 관측소
     rf_codes: List[str] = Query(default=[]),
     wl_codes: List[str] = Query(default=[]),
@@ -61,10 +62,11 @@ def view_table(
     if q1 <= q0:
         return {"columns": ["time"], "rows": [], "page": page, "size": size}
     
-    if include_ti and rf_codes:
-        rf_codes = [c for c in rf_codes]
-    else :
-        rf_codes = [c for c in rf_codes if not str(c).endswith("ti")]
+    rf_codes = [c for c in rf_codes]
+    # if include_ti and rf_codes:
+    #     rf_codes = [c for c in rf_codes]
+    # else :
+    #     rf_codes = [c for c in rf_codes if not str(c).endswith("ti")]
         
     if not rf_codes and not wl_codes:
         raise HTTPException(400, "rf_codes and wl_codes are empty")
@@ -78,8 +80,8 @@ def view_table(
     if rf_codes:
         rf_filter += " AND obscd = ANY(%s)"
         rf_params.append(rf_codes)
-    if include_ti:
-        rf_filter += " AND obscd NOT LIKE '%%ti'"
+    # if include_ti:
+    #     rf_filter += " AND obscd NOT LIKE '%%ti'"
 
     wl_filter = ""
     wl_params = []
@@ -98,7 +100,7 @@ def view_table(
 
     # (2) RF: time x obscd wide
     if rf_codes:        
-        df_rf = query_module.get_rf_data(include_ti, times, rf_codes, db)
+        df_rf = query_module.get_rf_data(times, rf_codes, db)
         if not df_rf.empty: 
             out = pivot_data('rf', out, df_rf)
     # (3) WL/Q: time x obscd wide (컬럼명 suffix)
@@ -106,8 +108,8 @@ def view_table(
         df_wl = query_module.get_wl_data(times, wl_codes, db)
         if not df_wl.empty:
             out = pivot_data('wl', out, df_wl)
-            if include_q:
-                out = pivot_data('flow', out, df_wl)
+            # if include_q:
+            #     out = pivot_data('flow', out, df_wl)
 
     # (4) 결측 제거
     if dropna:
@@ -135,167 +137,144 @@ def view_table(
 def ensure_dir(p: Path):
     p.mkdir(parents=True, exist_ok=True)
 
-def session_dir(session_id: str) -> Path:
-    TMP_ROOT = Path("./temp/sessions")
-    return TMP_ROOT / session_id
+def build_dir(build_id: str) -> Path:
+    TMP_ROOT = Path("./temp")
+    return TMP_ROOT / build_id
 
-def session_paths(session_id: str):
-    base = session_dir(session_id)
+def build_paths(build_id: str):
+    base = build_dir(build_id)
     return {
         "base": base,
-        "meta": base / "meta",
         "raw": base / "raw",
         "miet": base / "miet",
         "logs": base / "logs",
-        "session_json": base / "meta" / "session.json",
+        "build_json": base / "build.json",
     }
 
-def ymdhm_from_iso(s: str) -> str:
-    # "2025-01-01T00:00:00" -> "202501010000"
-    dt = pd.to_datetime(s)
-    return dt.strftime("%Y%m%d%H%M")
+def read_build(build_id: str) -> dict:
+    p = build_paths(build_id)
+    if not p["build_json"].exists():
+        raise HTTPException(404, "build not found")
+    return json.loads(p["build_json"].read_text(encoding="utf-8"))
 
-def years_in_range(start_ymdhm: str, end_ymdhm: str) -> list[int]:
+def write_build(build_id: str, data: dict):
+    p = build_paths(build_id)
+    p["build_json"].write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+def iso_to_ymdhm(s: str) -> str:
+    return pd.to_datetime(s).strftime("%Y%m%d%H%M")
+
+def year_bounds(y: int):
+    return f"{y}01010000", f"{y+1}01010000"
+
+def years_between(start_ymdhm: str, end_ymdhm: str):
     s = pd.to_datetime(start_ymdhm, format="%Y%m%d%H%M")
     e = pd.to_datetime(end_ymdhm, format="%Y%m%d%H%M")
     return list(range(s.year, e.year + 1))
 
-class SessionCreateReq(BaseModel):
-    start: str                 # ISO
-    end: str                   # ISO
-    rf_codes: list[str] = []
-    wl_codes: list[str] = []
-    exclude_ti: bool = True
-    dropna: bool = True
-    input_cols: list[str] = []
-    output_cols: list[str] = []
+class BuildCreateReq(BaseModel):
+    dataset_name: str
+    obs: dict                 # {"rf":[...], "wl":[...]}
+    obs_map: dict             # {"1018...":"서울시(...)"}
+    io: dict                  # {"inputs":[...], "targets":[...]}  (v1: targets는 WL 고정)
+    split: dict               # {"train":0.7,"val":0.15,"test":0.15}
+    start: str                # ISO
+    end: str                  # ISO
 
-@router.post("/session")
-def create_session(req: SessionCreateReq):
-    # session_id: 간단히 timestamp 기반/uuid 등으로 생성 (uuid 추천)
-    import uuid
-    session_id = uuid.uuid4().hex
+@router.post("/datasets/create/buildinfo")
+def create_build(req: BuildCreateReq):
+    build_id = uuid.uuid4().hex
+    p = build_paths(build_id)
+    ensure_dir(p["base"]); ensure_dir(p["raw"]); ensure_dir(p["miet"]); ensure_dir(p["logs"])
 
-    p = session_paths(session_id)
-    for k in ["meta", "raw", "miet", "logs"]:
-        ensure_dir(p[k])
+    build = {
+        "id": build_id,
+        "dataset_name": req.dataset_name,
 
-    # 티센 제외
-    rf_codes = req.rf_codes
-    if req.exclude_ti:
-        rf_codes = [c for c in rf_codes if not str(c).endswith("ti")]
+        "obs": req.obs,
+        "obs_map": req.obs_map,
+        "io": req.io,
+        "split": req.split,
 
-    session_meta = req.model_dump()
-    session_meta["session_id"] = session_id
-    session_meta["start_ymdhm"] = ymdhm_from_iso(req.start)
-    session_meta["end_ymdhm"] = ymdhm_from_iso(req.end)
-    session_meta["rf_codes"] = rf_codes
+        # 최종 저장 시 확정
+        "dataset_path": None,
+        "dataset_files": {"train": [], "valid": [], "test": []},
 
-    p["session_json"].write_text(json.dumps(session_meta, ensure_ascii=False, indent=2), encoding="utf-8")
+        # 원천데이터 생성에 필요 (프로토타입 최소 추가)
+        "start": req.start,
+        "end": req.end,
+        "start_ymdhm": iso_to_ymdhm(req.start),
+        "end_ymdhm": iso_to_ymdhm(req.end),
+    }
 
-    return {"session_id": session_id}
+    write_build(build_id, build)
+    return {"id": build_id}
 
-def read_session(session_id: str) -> dict:
-    p = session_paths(session_id)
-    if not p["session_json"].exists():
-        raise HTTPException(404, "session not found")
-    return json.loads(p["session_json"].read_text(encoding="utf-8"))
+@router.post("/datasets/create/{build_id}/export_raw")
+def export_raw(build_id: str):
+    build = read_build(build_id)
+    p = build_paths(build_id)
 
-@router.post("/session/{session_id}/export_raw")
-def export_raw(session_id: str):
-    meta = read_session(session_id)
-    p = session_paths(session_id)
+    start_s = build["start_ymdhm"]
+    end_s = build["end_ymdhm"]
 
-    start_s = meta["start_ymdhm"]
-    end_s = meta["end_ymdhm"]
-    rf_codes = meta.get("rf_codes", [])
-    wl_codes = meta.get("wl_codes", [])
-    dropna = meta.get("dropna", True)
+    rf_codes = build["obs"].get("rf", [])
+    wl_codes = build["obs"].get("wl", [])
 
     if not rf_codes and not wl_codes:
-        raise HTTPException(400, "no codes in session")
+        raise HTTPException(400, "no obs codes")
 
-    yrs = years_in_range(start_s, end_s)
+    years = years_between(start_s, end_s)
+    db = Databases()
+    
+    for y in years:
+        y0, y1 = year_bounds(y)
+        q0 = max(start_s, y0)
+        q1 = min(end_s, y1)
+        if q1 <= q0:
+            continue
 
-    with get_conn() as conn:
-        for y in yrs:
-            y0 = f"{y}01010000"
-            y1 = f"{y+1}01010000"
+        # time list (문자열 time 기준)
+        sql_time = """
+        WITH t AS (
+            SELECT time FROM obs_mm_rf
+            WHERE time >= %s AND time < %s AND obscd = ANY(%s)
+            UNION
+            SELECT time FROM obs_mm_wl
+            WHERE time >= %s AND time < %s AND obscd = ANY(%s)
+        )
+        SELECT time
+        FROM t
+        GROUP BY time
+        ORDER BY time;
+        """
 
-            q0 = max(start_s, y0)
-            q1 = min(end_s, y1)
-            if q1 <= q0:
-                continue
+        # ANY(%s) 빈 배열 방지용 더미
+        rf_arg = rf_codes if rf_codes else ["__none__"]
+        wl_arg = wl_codes if wl_codes else ["__none__"]
 
-            # 1) 해당 연도 time 축 만들기 (distinct time)
-            sql_time = """
-            WITH t AS (
-              SELECT time FROM obs_mm_rf
-              WHERE time >= %s AND time < %s AND obscd = ANY(%s)
-              UNION
-              SELECT time FROM obs_mm_wl
-              WHERE time >= %s AND time < %s AND obscd = ANY(%s)
-            )
-            SELECT time FROM t
-            GROUP BY time
-            ORDER BY time;
-            """
-            # ANY(%s)에는 list 그대로 OK
-            times_rows = []
-            with conn.cursor() as cur:
-                cur.execute(sql_time, (q0, q1, rf_codes or ["__none__"], q0, q1, wl_codes or ["__none__"]))
-                times_rows = cur.fetchall()
-            times = [r[0] for r in times_rows]
-            if not times:
-                continue
+        rows = db.execute(sql_time, args=(q0, q1, rf_arg, q0, q1, wl_arg))
+        times = [r["time"] for r in rows]
 
-            out = pd.DataFrame({"time": times})
+        if not times:
+            continue
 
-            # 2) RF wide
-            if rf_codes:
-                sql_rf = """
-                SELECT time, obscd, rf_mm
-                FROM obs_mm_rf
-                WHERE time = ANY(%s) AND obscd = ANY(%s);
-                """
-                with conn.cursor(cursor_factory=RealDictCursor) as cur:
-                    cur.execute(sql_rf, (times, rf_codes))
-                    rf_rows = cur.fetchall()
-                if rf_rows:
-                    df_rf = pd.DataFrame(rf_rows)
-                    pv = df_rf.pivot_table(index="time", columns="obscd", values="rf_mm", aggfunc="first").reset_index()
-                    out = out.merge(pv, on="time", how="left")
+        out = pd.DataFrame({"time": times})
 
-            # 3) WL/Q wide
-            if wl_codes:
-                sql_wl = """
-                SELECT time, obscd, wl, q
-                FROM obs_mm_wl
-                WHERE time = ANY(%s) AND obscd = ANY(%s);
-                """
-                with conn.cursor(cursor_factory=RealDictCursor) as cur:
-                    cur.execute(sql_wl, (times, wl_codes))
-                    wl_rows = cur.fetchall()
-                if wl_rows:
-                    df_wl = pd.DataFrame(wl_rows)
+        # RF wide
+        if rf_codes:          
+            df = query_module.get_rf_data(times, rf_codes, db)   
+            out = pivot_data('rf', out, df)
 
-                    pv_wl = df_wl.pivot_table(index="time", columns="obscd", values="wl", aggfunc="first")
-                    pv_wl.columns = [f"{c}_WL" for c in pv_wl.columns]
-                    out = out.merge(pv_wl.reset_index(), on="time", how="left")
+        # WL/Q wide (v1 타깃은 wl이지만 원천은 q까지 함께 둬도 됨)
+        if wl_codes:
+            df = query_module.get_wl_data(times, wl_codes, db)
+            out = pivot_data('wl', out, df)
 
-                    pv_q = df_wl.pivot_table(index="time", columns="obscd", values="q", aggfunc="first")
-                    pv_q.columns = [f"{c}_Q" for c in pv_q.columns]
-                    out = out.merge(pv_q.reset_index(), on="time", how="left")
+        # 사람이 읽기 좋게 time 변환
+        out["time"] = pd.to_datetime(out["time"], format="%Y%m%d%H%M").dt.strftime("%Y-%m-%d %H:%M")
 
-            # 4) 결측 제거
-            if dropna and len(out.columns) > 1:
-                out = out.dropna(subset=[c for c in out.columns if c != "time"])
+        out_path = p["raw"] / f"raw_{y}.csv"
+        out.to_csv(out_path, index=False, encoding="utf-8-sig")
 
-            # 5) time을 사람이 읽기 좋게
-            out["time"] = pd.to_datetime(out["time"], format="%Y%m%d%H%M").dt.strftime("%Y-%m-%d %H:%M")
-
-            # 6) 저장(연도별)
-            out_path = p["raw"] / f"raw_{y}.csv"
-            out.to_csv(out_path, index=False, encoding="utf-8-sig")
-
-    return {"status": "OK", "session_id": session_id}
+    return {"status": "OK"}

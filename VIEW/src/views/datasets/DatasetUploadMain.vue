@@ -9,8 +9,8 @@
           강우사상 분리</span>
       </div>
 
-      <SearchData  v-if="step=='search'"/>
-      <SeperateData v-else/>
+      <SearchData v-if="step == 'search'" />
+      <SeperateData v-else />
 
       <div class="step_wrap">
         <button @click="moveToStep('search')">이전으로</button>
@@ -18,32 +18,80 @@
       </div>
     </div>
   </div>
+  <LoadingSpinner :text=this.loadingTxt :isLoadingNow=this.isLoading />
 </template>
 <script>
 import SearchData from "./SearchData.vue";
 import SeperateData from "./SeperateData.vue";
+import { mapState, mapActions } from "vuex";
+import axios from "axios"
+import LoadingSpinner from "../../components/LoadingSpinner.vue";
 
 export default {
   name: "DatasetUploadMain",
-  components: { SearchData, SeperateData },
+  components: { SearchData, SeperateData, LoadingSpinner },
 
   data() {
     return {
       // ---- step
       step: "search",
-
+      loadingTxt: "",
+      isLoading: false,      
+      is_develop : true
     };
   },
 
   computed: {
+    ...mapState("MapDataset", ["createReq", "buildId"]),
+    max_step(){
+      return this.step_list.length - 1;
+    }
   },
 
   mounted() {
   },
 
   methods: {
+    ...mapActions("MapDataset", ["setBuildId"]),
     moveToStep(step) {
-      this.step = step
+      if (step == 'seperate') {
+        //데이터셋 분리
+        this.createBuildInfo(step);
+      }else{
+        //이전으로 이동
+        this.step = step
+      }
+    },
+    async createBuildInfo(step) {
+      if (this.createReq == null) {
+        alert("데이터 조회를 실행해주세요!");
+        return;
+      }
+      const params = this.createReq
+      const res = await axios.post("/mlops/api/datasets/create/buildinfo", params);
+      this.setBuildId(res.data);
+      if (this.is_develop){
+        this.step = step
+        return;
+      }
+      if (this.buildId != null) {
+        try {
+          this.loadingTxt = "연도별 Raw 데이터 생성중입니다";
+          this.isLoading = true;
+          console.time(); // 측정 시작
+          await axios.post(`/mlops/api/datasets/create/${this.buildId.id}/export_raw`);
+          console.timeEnd(); // 측정 종료
+          this.step = step
+        } catch (e) {
+          console.log(e);
+          alert("Raw데이터 생성중 오류가 발생했습니다.");
+        } finally {
+          this.isLoading = false;
+          this.loadingTxt = "";
+
+        }
+
+      }
     }
   },
 };

@@ -19,7 +19,7 @@ export default createStore({
   modules: {
     MapMLOps : MapMLOps,
     // MapModel : MapModel,
-    // MapDataset : MapDataset,
+    MapDataset : MapDataset,
     // MapOBS : MapOBS,
     // MapMetric : MapMetric,
 

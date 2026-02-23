@@ -1,5 +1,5 @@
 <template>
-  <div class="tableWrap">
+  <div class="tableWrap" :style="wrapStyle">
     <table class="tbl">
       <thead>
         <tr>
@@ -14,7 +14,7 @@
     </table>
 
     <div v-if="loading" class="loading">로딩중...</div>
-    <div v-if="!loading && rows.length === 0" class="empty">조회된 데이터 없음</div>
+    <div v-if="!loading && rows.length === 0" class="empty">데이터 없음</div>
   </div>
 </template>
 
@@ -25,6 +25,14 @@ export default {
     columns: { type: Array, required: true },
     rows: { type: Array, required: true },
     loading: { type: Boolean, default: false },
+    
+    height: { type: [String, Number], default: 600 }, // 600 or "600px"
+  },
+  computed: {
+    wrapStyle() {
+      const h = this.height;
+      return { height: typeof h === "number" ? `${h}px` : h };
+    },
   },
 };
 </script>
@@ -32,7 +40,6 @@ export default {
 <style scoped>
 .tableWrap {
   position: relative;
-  height: 600px;
   overflow: auto;
 }
 

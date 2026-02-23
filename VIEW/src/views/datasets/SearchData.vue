@@ -95,6 +95,7 @@ import DataTable from "../../components/DataTable.vue";
 import qs from "qs";
 import timezone from "dayjs/plugin/timezone";
 import utc from "dayjs/plugin/utc";
+import { mapState, mapActions } from "vuex";
 dayjs.extend(utc);
 dayjs.extend(timezone);
 
@@ -147,6 +148,7 @@ export default {
     },
 
     computed: {
+        ...mapState("MapDataset", ["createReq"]),
         // 시작~종료 날짜 기준 연도 option 생성
         yearOptions() {
             const sY = dayjs(this.start_date).year();
@@ -177,6 +179,8 @@ export default {
     },
 
     methods: {
+        ...mapActions("MapDataset", ["setCreateReq"]),
+
         async getObsList() {
             const res = await axios.get("/mlops/api/datasets/get_obs_list");
             this.obs_list = res.data ?? [];
@@ -201,7 +205,8 @@ export default {
                     rf.push({ key: code, label: name, type: "rf", obscd: code });
                 } else if (o.obstype === "wl") {
                     // WL/Q 후보 둘 다 제공
-                    wl.push({ key: `${code}_WL`, label: `${name} 수위(WL)`, type: "wl", obscd: code });
+                    wl.push({ key: `${code}`, label: `${name} 수위(WL)`, type: "wl", obscd: code });
+                    //wl.push({ key: `${code}_WL`, label: `${name} 수위(WL)`, type: "wl", obscd: code });
                     //wl.push({ key: `${code}_Q`, label: `${name} 유량(Q)`, type: "q", obscd: code });
                 }
             }
@@ -308,7 +313,8 @@ export default {
                 alert("관측소를 최소 1개 이상 선택하세요.");
                 return;
             }
-
+            const req = this.makeBuildCreateReq();
+            this.setCreateReq(req)
             // 2) 서버 전달용 시간 문자열(ISO 권장)
             //    백엔드가 ISO를 받게 만드는 게 제일 안전
             const start = dayjs(this.start_date).format("YYYY-MM-DDTHH:mm:ss");
@@ -355,8 +361,8 @@ export default {
 
                     // 옵션
                     dropna: this.lastQuery.dropna,
-                    include_ti: true, //티센계수 포함여부
-                    include_q: false, //유량자료 포함여부
+                    //include_ti: true, //티센계수 포함여부
+                    //include_q: false, //유량자료 포함여부
 
                     // 선택 관측소
                     rf_codes: this.lastQuery.rf_codes,
@@ -380,6 +386,54 @@ export default {
                 this.loading = false;
             }
         },
+
+        makeBuildCreateReq() { // 데이터셋 구성 메타정보 생성
+            // chked_obs: 사용자가 체크한 관측소코드 배열(ObsTree v-model)
+            // obs_list: [{obscd, obsnm, obstype}, ...]
+            const selected = new Set(this.chked_obs);
+
+            const rf = [];
+            const wl = [];
+            const obs_map = {};
+
+            for (const o of this.obs_list) {
+                const code = String(o.obscd);
+                if (!selected.has(code)) continue;
+
+                obs_map[code] = String(o.obsnm) + (o.obstype==='wl' ? "_WL" : "");
+
+                if (o.obstype === "rf") {
+                    rf.push(code);
+                } else if (o.obstype === "wl") {
+                    wl.push(code);
+                }
+            }
+
+            // io: v1에서 targets는 WL 고정, targets에는 "관측소코드"만 넣음
+            // UI에서 output_cols를 따로 두고 있다면 그걸 쓰면 됨.
+            // (아래는 예시: 첫번째 wl을 타깃으로 자동 설정. 보스 UI에 맞게 변경)
+            const targets = this.output_cols?.length ? this.output_cols : (wl.length ? [wl[0]] : []);
+
+            // inputs: 현재 input_cols가 코드 리스트라고 했으니 그대로 사용
+            const inputs = this.input_cols?.length ? this.input_cols : rf;
+
+            // split: 프로토타입 기본값
+            const split = { train: 0.7, val: 0.15, test: 0.15 };
+
+            const start_ymdhm = dayjs(this.start_date).format("YYYY-MM-DD HH:mm");
+            const end_ymdhm   = dayjs(this.end_date).format("YYYY-MM-DD HH:mm");
+
+            return {
+                dataset_name: "example_project", // UI에서 입력 받는 값으로 교체
+                obs: { rf, wl },
+                obs_map,
+                io: { inputs, targets },
+                split,
+                start: start_ymdhm,
+                end: end_ymdhm,
+            };
+        }
+
     },
 };
 </script>

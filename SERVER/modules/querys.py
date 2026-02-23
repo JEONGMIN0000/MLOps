@@ -37,18 +37,18 @@ def get_time_df(rf_filter, wl_filter, time_params, db:Databases):
     #return pd.read_sql(sql_time, db.db, params=time_params)
 
 def load_obs_name_map(db:Databases) -> Dict[str, str]:
-    df = pd.read_sql("SELECT obscd, obsnm FROM obs_info", db.db)
+    #df = pd.read_sql("SELECT obscd, obsnm FROM obs_info", db.db)
+    df = db.searchToDF("SELECT obscd, obsnm FROM obs_info")
     # obscd가 숫자형/문자형 섞여도 안전하게 문자열로 통일
     return {str(r.obscd): str(r.obsnm) for r in df.itertuples(index=False)}
 
 
-def get_rf_data(include_ti, times, rf_codes, db:Databases):
+def get_rf_data(times, rf_codes, db:Databases):
     sql_rf = f"""
         SELECT time, obscd, rf
         FROM obs_mm_rf
         WHERE time = ANY(%s)
             AND obscd = ANY(%s)
-            {"AND obscd NOT LIKE '%%ti'" if include_ti==False else ""}
         """
     return db.searchToDF(sql_rf, args=(times, rf_codes))
     #return pd.read_sql(sql_rf, db.db, params=(times, rf_codes))
