@@ -4,3 +4,18 @@ db :
   db_name : MLOps
   user : magpie
   passwd : Magpie12#$
+
+# 서버 측에서 쓰이는 경로들
+paths:
+  base_dir: .   # config.yaml위치 폴더를 디폴트로. 절대 경로로 쓰는 게 나음.
+  # 데이터셋 경로
+  # 다음과 같이 저장됨
+  # dataset_dir/{데이터셋이름}/build.json
+  # dataset_dir/{데이터셋이름}/files/*.csv
+  dataset_dir: datasets
+  # 학습 진행 상태 저장 경로
+  # 다음과 같이 저장됨
+  # train_dir/{모델이름}/models/*.weights.h5
+  # train_dir/{모델이름}/models/*.scaler.pkl
+  # train_dir/{모델이름}/logs/*.txt
+  train_dir: trains
