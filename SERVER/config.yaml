@@ -2,8 +2,8 @@ db :
   host : 192.168.0.111
   port : 5432
   db_name : MLOps
-  user : magpie
-  passwd : Magpie12#$
+  user : postgres
+  passwd : postgres
 
 # 서버 측에서 쓰이는 경로들
 paths:
