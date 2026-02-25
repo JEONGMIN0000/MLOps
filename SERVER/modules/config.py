@@ -61,6 +61,22 @@ class config:
 
     y_cols: Optional[List[str]] = None
 
+    rf_map = {
+        "R_한국학중앙연구원": "10184040",
+        "R_대장동": "10184130",
+        "R_구미초교": "10184230",
+        "R_대곡교": "10184100",
+        "R_성남북초교": "10184180",
+        "R_남한산초교": "10164020",
+        "R_궁내교_Ti": "1018650ti",
+        "R_대곡교_Ti": "1018655ti",
+    }
+
+    wl_map = {
+        "WL_궁내교": "1018650",
+        "WL_대곡교": "1018655",
+    }
+
     # 이벤트 분할
     dataset_files: Dict[str, List[str]] = field(default_factory=lambda: {
         "train": [],

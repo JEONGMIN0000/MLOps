@@ -346,7 +346,7 @@ def build_model(config, x_cols, f_cols, y_cols):
 
 
 def compile_model(model, config):
-    opt = Adam(learning_rate=0.01)
-    # opt = Adam(learning_rate=config.lr)
+    opt = Adam(learning_rate=0.01) # 기존 Parallel 코드
+    # opt = Adam(learning_rate=config.lr) # config에 맞게
     model.compile(loss=config.loss, optimizer=opt)
     return model
