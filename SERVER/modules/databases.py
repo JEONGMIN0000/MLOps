@@ -8,8 +8,15 @@ import os, yaml
 # 클래스 호출 예시 : db_conn = Databases(profile="db")
 class Databases():
     def __init__(self, profile:str="db"):        
+
+        CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
+        BASE_DIR = os.path.dirname(CURRENT_DIR)
+
+        config_path = os.path.join(BASE_DIR, "config.yaml")
         
-        with open("config.yaml", "r", encoding="utf-8") as f:
+        with open(config_path, "r", encoding="utf-8") as f:
+        
+        # with open("config.yaml", "r", encoding="utf-8") as f:
             cfg = yaml.safe_load(f)
         
         profile = os.getenv("PROFILE", profile)
