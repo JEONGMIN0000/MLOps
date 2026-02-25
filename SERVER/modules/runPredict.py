@@ -7,7 +7,6 @@ import matplotlib.pyplot as plt
 from metrics import calc_metrics
 from config import config
 from multiLSTMModel import build_model
-
 from Predict import (
     load_model_bundle,
     calc_metrics_safe,
@@ -18,6 +17,7 @@ from Predict import (
     makeResultChart,
 )
 from db_data import make_df_from_db, fetch_wl_obs
+from path_utils import load_paths
 
 
 def make_inputs(df: pd.DataFrame, cfg: config, sx, sf):
@@ -43,12 +43,14 @@ def runPredict():
 
     target = "궁내교"
     base_time = "2024-07-25 18:30"
-    modelName = "20260220_160344"
-    CFG_NAME = "gn_example_project"
+    modelName = "20260225_174307"
+    CFG_NAME = "example_project"
 
     CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))   # .../SERVER/modules
     BASE_DIR = os.path.dirname(CURRENT_DIR)                    # .../SERVER
-    PROJECT_DIR = os.path.join(BASE_DIR, "projects", "example_project")
+    paths = load_paths()
+
+    PROJECT_DIR = paths["BASE_DIR"]
 
     # 1) 최신 run_dir 찾고 summary 로드
     # 2) config 복원
@@ -56,7 +58,8 @@ def runPredict():
     # 4) scaler 로드
     # 5) 모델 빌드 + weights 로드 (standalone 핵심)
 
-    manual_run_dir = os.path.join(PROJECT_DIR, "logs", CFG_NAME, modelName)
+    paths = load_paths()
+    manual_run_dir = os.path.join(paths["TRAIN_DIR"], CFG_NAME, modelName)
 
     run_dir, summary, cfg, model, sx, sf, sy = load_model_bundle(
         PROJECT_DIR,
@@ -67,7 +70,7 @@ def runPredict():
 
     # 6) 예측
     #예측 결과 파일 경로
-    RESULT_DIR = os.path.join(PROJECT_DIR, "result")
+    RESULT_DIR = os.path.join(run_dir, "results")
     os.makedirs(RESULT_DIR, exist_ok=True)
 
     df = make_df_from_db(base_time, cfg, config.rf_map, config.wl_map, profile="db", slide_step=0)

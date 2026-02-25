@@ -57,7 +57,7 @@ def load_model_bundle(project_dir: str, cfg_name: str, build_model_fn, run_dir: 
         raise FileNotFoundError(f"Specified run_dir not found: {run_dir}")
     print("📂 Using specified run dir:", run_dir)
 
-    summary = load_json(os.path.join(run_dir, "run_summary.json"))
+    summary = load_json(os.path.join(run_dir, "logs", "run_summary.json"))
 
     # 2) config 복원
     cfg = config(**summary["config"])  # config는 dataclass + to_dict()로 저장됨

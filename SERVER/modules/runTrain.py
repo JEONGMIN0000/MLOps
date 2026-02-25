@@ -11,6 +11,8 @@ import random
 import numpy as np
 import tensorflow as tf
 
+from path_utils import load_paths
+
 def set_seed(seed: int, deterministic: bool = False):
     random.seed(seed) # 파이썬 random
     np.random.seed(seed) # numpy 난수
@@ -46,17 +48,13 @@ def runTrain(cfg):
 
     set_seed(cfg.seed, cfg.deterministic)
 
-    # 2) run dir 생성
-    CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))   # modules
-    BASE_DIR = os.path.dirname(CURRENT_DIR)                    # SERVER
+    # 2, 3) run dir 생성 , 데이터셋 조회
+    paths = load_paths()
 
-    PROJECT_DIR = os.path.join(BASE_DIR, "projects", "example_project")
+    dataset_name = cfg.name  # 예: "gn_example_project"
 
-    run_dir = make_run_dir(os.path.join(PROJECT_DIR, "models"), cfg.name)
-
-    # 3) 데이터셋 조회
-    # runTrain.py 기준 경로
-    DATA_PATH = os.path.join( BASE_DIR, "projects", "example_project", "datasets", "*.csv" )
+    DATA_PATH = os.path.join(paths["DATASET_DIR"], dataset_name, "files", "*.csv")
+    run_dir = make_run_dir(paths["TRAIN_DIR"], cfg.name)
 
     raw = load_data(DATA_PATH)
 
@@ -109,6 +107,8 @@ def runTrain(cfg):
     # 9) 저장 (weights + scaler)
     save_info = trainer.save_model(model, sx=sx, sf=sf, sy=sy)   # 내부에서 model.save(...)
     weights_path = save_info["weights_path"]
+    log_dir = os.path.join(run_dir, "logs")
+    os.makedirs(log_dir, exist_ok=True)
     print("[INFO] saved weights:", weights_path)
 
     # 10) 평가/결과 표출
@@ -129,7 +129,7 @@ def runTrain(cfg):
     }
 
     # dataset_meta 저장
-    save_dataset_meta(run_dir, cfg, split_info, train_ts, valid_ts, test_ts, timestep_minutes=10, hindcast_assumption=True, save=True)
+    save_dataset_meta(log_dir, cfg, split_info, train_ts, valid_ts, test_ts, timestep_minutes=10, hindcast_assumption=True, save=True)
 
     #summary 저장
     summary = {
@@ -142,7 +142,7 @@ def runTrain(cfg):
         "summary_row": summary_row,
     }
 
-    save_json(os.path.join(run_dir, "run_summary.json"), summary)
+    save_json(os.path.join(log_dir, "run_summary.json"), summary)
     print('[ Summary is finished. ] ') 
     return summary
 
@@ -152,7 +152,7 @@ if __name__ == "__main__":
 
     #테스트용
     cfg = config(
-        name="gn_example_project",
+        name="example_project",
         target="궁내교",
         seq_length=36,
         predict_length=36,

@@ -77,8 +77,11 @@ class saveModel:
         
         os.makedirs(self.run_dir, exist_ok=True)
 
-        weights_path = os.path.join(self.run_dir, f"model_{target}.weights.h5")
-        scaler_path = os.path.join(self.run_dir, f"scaler_{target}.pkl")
+        models_dir = os.path.join(self.run_dir, "models")
+        os.makedirs(models_dir, exist_ok=True)
+
+        weights_path = os.path.join(models_dir, f"model_{target}.weights.h5")
+        scaler_path  = os.path.join(models_dir, f"scaler_{target}.pkl")
 
         # 1) weights만 저장 (커스텀 모델 직렬화 문제 회피)
         model.save_weights(weights_path)
@@ -104,7 +107,7 @@ class saveModel:
             ))
 
         # ModelCheckpoint (weights-only)
-        best_w_path = os.path.abspath(os.path.join(self.run_dir, f"best_{self.config.target}.weights.h5"))
+        best_w_path = os.path.join(self.run_dir, "models", f"best_{self.config.target}.weights.h5")
         if getattr(self.config, "use_checkpoint", True):
             callbacks.append(tf.keras.callbacks.ModelCheckpoint(
                 filepath=best_w_path,

@@ -6,7 +6,6 @@ import matplotlib.pyplot as plt
 from metrics import calc_metrics
 from config import config
 from multiLSTMModel import build_model
-
 from Predict import (
     load_model_bundle,
     calc_metrics_safe,
@@ -15,6 +14,7 @@ from Predict import (
     drawCorrectionGraph,
 )
 from db_data import make_df_from_db, fetch_wl_obs
+from path_utils import load_paths
 
 
 def make_inputs(df: pd.DataFrame, cfg: config, sx, sf, n):
@@ -48,8 +48,8 @@ def runPointPredict():
 
     target = "궁내교"
     base_time = "2024-07-23 18:30"
-    modelName = "20260220_160344"
-    CFG_NAME = "gn_example_project"
+    modelName = "20260225_174307"
+    CFG_NAME = "example_project"
 
     time = 1        # 1 / 3 (시간)
 
@@ -65,9 +65,9 @@ def runPointPredict():
         print( "오류 : 1시간/3시간만 지원")
         return
 
-    CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))   # .../SERVER/modules
-    BASE_DIR = os.path.dirname(CURRENT_DIR)                    # .../SERVER
-    PROJECT_DIR = os.path.join(BASE_DIR, "projects", "example_project")
+    paths = load_paths()
+
+    PROJECT_DIR = paths["BASE_DIR"]
 
     # 1) 최신 run_dir 찾고 summary 로드
     # 2) config 복원
@@ -75,13 +75,14 @@ def runPointPredict():
     # 4) scaler 로드
     # 5) 모델 빌드 + weights 로드 (standalone 핵심)
 
-    manual_run_dir = os.path.join(PROJECT_DIR, "logs", CFG_NAME, modelName)
+    paths = load_paths()
+    manual_run_dir = os.path.join(paths["TRAIN_DIR"], CFG_NAME, modelName)
 
     run_dir, summary, cfg, model, sx, sf, sy = load_model_bundle(PROJECT_DIR, CFG_NAME, build_model, run_dir=manual_run_dir)
 
     # 6) 예측
     #예측 결과 파일 경로
-    RESULT_DIR = os.path.join(PROJECT_DIR, "result")
+    RESULT_DIR = os.path.join(run_dir, "results")
     os.makedirs(RESULT_DIR, exist_ok=True)
 
     # time=1이면 TOTAL_STEP=6 -> K=6이라 보면 slide_steps=5

@@ -1,12 +1,12 @@
 {
-  "run_dir": "D:\\AI\\MLops\\SERVER\\projects\\example_project\\logs\\gn_example_project\\20260220_160344",
+  "run_dir": "D:\\AI\\MLops\\SERVER\\trains\\example_project\\20260225_174307",
   "saved": {
-    "weights_path": "D:\\AI\\MLops\\SERVER\\projects\\example_project\\logs\\gn_example_project\\20260220_160344\\model_gn.weights.h5",
-    "scaler_path": "D:\\AI\\MLops\\SERVER\\projects\\example_project\\logs\\gn_example_project\\20260220_160344\\scaler_gn.pkl"
+    "weights_path": "D:\\AI\\MLops\\SERVER\\trains\\example_project\\20260225_174307\\models\\model_궁내교.weights.h5",
+    "scaler_path": "D:\\AI\\MLops\\SERVER\\trains\\example_project\\20260225_174307\\models\\scaler_궁내교.pkl"
   },
   "config": {
-    "name": "gn_example_project",
-    "target": "gn",
+    "name": "example_project",
+    "target": "궁내교",
     "use_model": "MultiLSTM",
     "seq_length": 36,
     "predict_length": 36,
@@ -38,25 +38,14 @@
     "proc_v_init": 0.001,
     "meas_v_init": 0.01,
     "x_cols": [
-      "R_한국학중앙연구원",
-      "R_대장동",
-      "R_구미초교",
       "R_대곡교",
-      "R_성남북초교",
-      "R_남한산초교",
-      "R_궁내교_Ti",
-      "R_대곡교_Ti",
+      "R_구미초교",
       "WL_궁내교",
       "WL_대곡교"
     ],
     "f_cols": [
-      "R_한국학중앙연구원",
-      "R_대장동",
-      "R_구미초교",
       "R_대곡교",
-      "R_성남북초교",
-      "R_남한산초교",
-      "R_궁내교_Ti",
+      "R_구미초교",
       "R_대곡교_Ti"
     ],
     "y_cols": [
@@ -145,50 +134,50 @@
     ]
   },
   "train_info": {
-    "train_sdate": "20260220_160357",
-    "train_edate": "20260220_164920",
-    "best_epoch": 27,
-    "final_loss": 0.003022520337253809,
-    "final_val_loss": 0.025487955659627914
+    "train_sdate": "20260225_174313",
+    "train_edate": "20260225_174835",
+    "best_epoch": 17,
+    "final_loss": 0.010361289605498314,
+    "final_val_loss": 0.03369840607047081
   },
   "eval": {
     "train": {
-      "loss": 0.003763702465221286,
-      "MAE": 0.010161995887756348,
-      "MAPE": 0.054042793810367584,
-      "RMSE": 0.015096803195774555,
-      "R2": 0.9925866691722532,
-      "CR2": 0.9934971130294652,
-      "QER": 9.62924418623711
+      "loss": 0.01238312665373087,
+      "MAE": 0.03343444690108299,
+      "MAPE": 0.17920690774917603,
+      "RMSE": 0.05182558298110962,
+      "R2": 0.9126361371731959,
+      "CR2": 0.9159566968822173,
+      "QER": 10.8289307849962
     },
     "valid": {
-      "loss": 0.022498657926917076,
-      "MAE": 0.06074638292193413,
-      "MAPE": 0.17992724478244781,
-      "RMSE": 0.09694849699735641,
-      "R2": 0.8367495465662844,
-      "CR2": 0.8575941812856652,
-      "QER": 91.6745750992574
+      "loss": 0.0268943402916193,
+      "MAE": 0.07261472940444946,
+      "MAPE": 0.26488056778907776,
+      "RMSE": 0.1097874641418457,
+      "R2": 0.7906476874669568,
+      "CR2": 0.8117398005309203,
+      "QER": 77.55433658904516
     },
     "test": {
-      "loss": 0.013914626091718674,
-      "MAE": 0.03756948560476303,
-      "MAPE": 0.0838269367814064,
-      "RMSE": 0.04638320580124855,
-      "R2": 0.5762506401002992,
-      "CR2": 0.7924113897295263,
-      "QER": 17.047855319350404
+      "loss": 0.019810520112514496,
+      "MAE": 0.05348839610815048,
+      "MAPE": 0.11995085328817368,
+      "RMSE": 0.076649971306324,
+      "R2": -0.1572080292217155,
+      "CR2": 0.36405502178881743,
+      "QER": 47.224048431769376
     }
   },
   "summary_row": {
-    "name": "gn_example_project",
-    "target": "gn",
-    "best_epoch": 27,
-    "train_loss": 0.003763702465221286,
-    "valid_loss": 0.022498657926917076,
-    "test_loss": 0.013914626091718674,
-    "train_r2": 0.9925866691722532,
-    "valid_r2": 0.8367495465662844,
-    "test_r2": 0.5762506401002992
+    "name": "example_project",
+    "target": "궁내교",
+    "best_epoch": 17,
+    "train_loss": 0.01238312665373087,
+    "valid_loss": 0.0268943402916193,
+    "test_loss": 0.019810520112514496,
+    "train_r2": 0.9126361371731959,
+    "valid_r2": 0.7906476874669568,
+    "test_r2": -0.1572080292217155
   }
 }

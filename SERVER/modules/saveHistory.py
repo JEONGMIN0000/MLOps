@@ -11,7 +11,13 @@ def make_run_dir(base_dir: str, config_name: str) -> str:
     if os.path.exists(run_dir) and not os.path.isdir(run_dir):
         raise RuntimeError(f"run_dir path exists but is not a directory: {run_dir}")
 
+    # run root
     os.makedirs(run_dir, exist_ok=True)
+
+    # subdirs
+    os.makedirs(os.path.join(run_dir, "models"), exist_ok=True)
+    os.makedirs(os.path.join(run_dir, "logs"), exist_ok=True)
+    
     return run_dir
 
 def _count_samples(ts: Tuple) -> Dict[str, Any]:

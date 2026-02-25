@@ -2,6 +2,7 @@ import psycopg2
 from psycopg2.extras import RealDictCursor
 import pandas as pd
 import os, yaml
+from path_utils import load_paths
 
 # DB 어댑터 클래스
 # config.yaml 의 db 정보를 읽어서 커넥트
@@ -9,14 +10,10 @@ import os, yaml
 class Databases():
     def __init__(self, profile:str="db"):        
 
-        CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
-        BASE_DIR = os.path.dirname(CURRENT_DIR)
+        paths = load_paths()
+        config_path = os.path.join(paths["BASE_DIR"], "config.yaml")
 
-        config_path = os.path.join(BASE_DIR, "config.yaml")
-        
         with open(config_path, "r", encoding="utf-8") as f:
-        
-        # with open("config.yaml", "r", encoding="utf-8") as f:
             cfg = yaml.safe_load(f)
         
         profile = os.getenv("PROFILE", profile)
