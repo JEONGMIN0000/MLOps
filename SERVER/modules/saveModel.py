@@ -8,6 +8,9 @@ EarlyStopping = tf.keras.callbacks.EarlyStopping
 from scipy.stats import pearsonr
 from sklearn.metrics import mean_squared_error, mean_absolute_error, mean_absolute_percentage_error, r2_score
 from metrics import calc_metrics
+CSVLogger = tf.keras.callbacks.CSVLogger
+TensorBoard = tf.keras.callbacks.TensorBoard
+
 
 def _rmse(real, pred):
     return float(np.sqrt(mean_squared_error(real, pred)))
@@ -97,6 +100,18 @@ class saveModel:
         validX, validF, validY, validI = valid_ts
 
         callbacks = []
+
+        # 로그 폴더
+        logs_dir = os.path.join(self.run_dir, "logs")
+        os.makedirs(logs_dir, exist_ok=True)
+
+        # Train 과정을 csv로 남기는 callback (sn_code 방식)
+        # train_info의 train_sdate를 쓰려면 fit 이후라서,
+        # 여기서는 현재시간을 한 번 만들어 사용
+        run_ts = os.path.basename(self.run_dir)
+        use_model = getattr(self.config, "use_model", "model")
+        csv_path = os.path.join(logs_dir, f"training_log_{run_ts}.csv")
+        callbacks.append(CSVLogger(csv_path, append=False))
 
         # EarlyStopping
         if getattr(self.config, "use_early_stop", True) and getattr(self.config, "early_stop", 0) and self.config.early_stop > 0:
