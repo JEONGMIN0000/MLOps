@@ -48,7 +48,7 @@ def runPointPredict():
 
     target = "궁내교"
     base_time = "2024-07-23 18:30"
-    modelName = "20260225_174307"
+    modelName = "20260226_093113"
     CFG_NAME = "example_project"
 
     time = 1        # 1 / 3 (시간)

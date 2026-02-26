@@ -1,8 +1,8 @@
 {
-  "run_dir": "D:\\AI\\MLops\\SERVER\\trains\\example_project\\20260225_174307",
+  "run_dir": "D:\\AI\\MLops\\SERVER\\trains\\example_project\\20260226_093113",
   "saved": {
-    "weights_path": "D:\\AI\\MLops\\SERVER\\trains\\example_project\\20260225_174307\\models\\model_궁내교.weights.h5",
-    "scaler_path": "D:\\AI\\MLops\\SERVER\\trains\\example_project\\20260225_174307\\models\\scaler_궁내교.pkl"
+    "weights_path": "D:\\AI\\MLops\\SERVER\\trains\\example_project\\20260226_093113\\models\\model_궁내교.weights.h5",
+    "scaler_path": "D:\\AI\\MLops\\SERVER\\trains\\example_project\\20260226_093113\\models\\scaler_궁내교.pkl"
   },
   "config": {
     "name": "example_project",
@@ -134,8 +134,8 @@
     ]
   },
   "train_info": {
-    "train_sdate": "20260225_174313",
-    "train_edate": "20260225_174835",
+    "train_sdate": "20260226_093119",
+    "train_edate": "20260226_093756",
     "best_epoch": 17,
     "final_loss": 0.010361289605498314,
     "final_val_loss": 0.03369840607047081
