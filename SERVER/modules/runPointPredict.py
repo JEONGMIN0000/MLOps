@@ -44,12 +44,10 @@ def make_inputs(df: pd.DataFrame, cfg: config, sx, sf, n):
 
 
 # 실행
-def runPointPredict():
+def runPointPredict(modelName, CFG_NAME):
 
     target = "궁내교"
     base_time = "2024-07-23 18:30"
-    modelName = "20260226_093113"
-    CFG_NAME = "example_project"
 
     time = 1        # 1 / 3 (시간)
 
@@ -66,7 +64,6 @@ def runPointPredict():
         return
 
     paths = load_paths()
-
     PROJECT_DIR = paths["BASE_DIR"]
 
     # 1) 최신 run_dir 찾고 summary 로드
@@ -75,7 +72,6 @@ def runPointPredict():
     # 4) scaler 로드
     # 5) 모델 빌드 + weights 로드 (standalone 핵심)
 
-    paths = load_paths()
     manual_run_dir = os.path.join(paths["TRAIN_DIR"], CFG_NAME, modelName)
 
     run_dir, summary, cfg, model, sx, sf, sy = load_model_bundle(PROJECT_DIR, CFG_NAME, build_model, run_dir=manual_run_dir)
@@ -177,4 +173,4 @@ def runPointPredict():
 
 
 if __name__ == "__main__":
-    runPointPredict()
+    runPointPredict(modelName="20260226_093113", CFG_NAME="example_project")
