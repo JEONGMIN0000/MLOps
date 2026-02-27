@@ -1,9 +1,9 @@
-from config import config
-from dataset import load_data, clean_reform, summarize_event_ranges
-from sequence import fit_scalers, apply_scalers, make_sequence_data
-from multiLSTMModel import build_model, compile_model
-from saveHistory import make_run_dir, save_dataset_meta, save_json
-from saveModel import saveModel
+from modules.config.config import config
+from modules.data.dataset import load_data, clean_reform, summarize_event_ranges
+from modules.data.sequence import fit_scalers, apply_scalers, make_sequence_data
+from modules.model.multiLSTMModel import build_model, compile_model
+from modules.result.saveHistory import make_run_dir, save_dataset_meta, save_json
+from modules.result.saveModel import saveModel
 
 import os
 import pandas as pd
@@ -11,7 +11,7 @@ import random
 import numpy as np
 import tensorflow as tf
 
-from path_utils import load_paths
+from modules.utils.path_utils import load_paths
 
 def set_seed(seed: int, deterministic: bool = False):
     random.seed(seed) # 파이썬 random

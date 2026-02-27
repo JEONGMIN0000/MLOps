@@ -3,19 +3,18 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
-from metrics import calc_metrics
-from config import config
-from multiLSTMModel import build_model
-from Predict import (
+from modules.evaluate.metrics import calc_metrics
+from modules.config.config import config
+from modules.model.multiLSTMModel import build_model
+from modules.predict.predict import (
     load_model_bundle,
     calc_metrics_safe,
     safe_time_for_path,
     validate_required_cols,
     drawCorrectionGraph,
 )
-from db_data import make_df_from_db, fetch_wl_obs
-from path_utils import load_paths
-
+from modules.data.db_data import make_df_from_db, fetch_wl_obs
+from modules.utils.path_utils import load_paths
 
 def make_inputs(df: pd.DataFrame, cfg: config, sx, sf, n):
     """

@@ -7,7 +7,7 @@ import tensorflow as tf
 EarlyStopping = tf.keras.callbacks.EarlyStopping
 from scipy.stats import pearsonr
 from sklearn.metrics import mean_squared_error, mean_absolute_error, mean_absolute_percentage_error, r2_score
-from metrics import calc_metrics
+from modules.evaluate.metrics import calc_metrics
 CSVLogger = tf.keras.callbacks.CSVLogger
 TensorBoard = tf.keras.callbacks.TensorBoard
 

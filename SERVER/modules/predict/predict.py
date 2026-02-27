@@ -5,8 +5,8 @@ import numpy as np
 import json
 import pickle
 
-from config import config
-from dataset import RENAME_MAP
+from modules.config.config import config
+from modules.data.dataset import RENAME_MAP
 
 import matplotlib.pyplot as plt
 import matplotlib

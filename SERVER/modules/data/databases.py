@@ -2,7 +2,7 @@ import psycopg2
 from psycopg2.extras import RealDictCursor
 import pandas as pd
 import os, yaml
-from path_utils import load_paths
+from modules.utils.path_utils import load_paths
 
 # DB 어댑터 클래스
 # config.yaml 의 db 정보를 읽어서 커넥트
